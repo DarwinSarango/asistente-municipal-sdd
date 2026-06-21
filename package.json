@@ -1,0 +1,22 @@
+{
+  "name": "asistente-municipal-sdd",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "test:backend": "npm run test -w apps/backend",
+    "test:backend:e2e": "npm run test:e2e -w apps/backend",
+    "test:frontend": "npm run test -w apps/frontend",
+    "db:generate": "npm run db:generate -w apps/backend",
+    "db:migrate": "npm run db:migrate -w apps/backend",
+    "db:seed": "npm run db:seed -w apps/backend"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}

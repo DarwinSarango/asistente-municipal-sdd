@@ -1,0 +1,46 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Tramite {
+  id             String      @id
+  nombre         String
+  descripcion    String
+  costo          String?
+  horario        String?
+  tiempoEstimado String?
+  activo         Boolean     @default(true)
+  requisitos     Requisito[]
+  keywords       Keyword[]
+}
+
+model Requisito {
+  id          String  @id
+  tramiteId   String
+  descripcion String
+  obligatorio Boolean @default(true)
+  orden       Int
+  tramite     Tramite @relation(fields: [tramiteId], references: [id], onDelete: Cascade)
+}
+
+model Keyword {
+  id        String  @id
+  tramiteId String
+  valor     String
+  peso      Int     @default(1)
+  tramite   Tramite @relation(fields: [tramiteId], references: [id], onDelete: Cascade)
+}
+
+model ConversationSession {
+  sessionId             String   @id
+  lastTramiteId         String?
+  pendingCandidateIds   String?
+  clarificationAttempts Int      @default(0)
+  updatedAt             DateTime @updatedAt
+  createdAt             DateTime @default(now())
+}
