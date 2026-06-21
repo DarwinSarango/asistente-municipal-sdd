@@ -1,0 +1,260 @@
+schema: spec-driven
+
+project:
+  name: Asistente Virtual Basado en NLP para la Consulta Automatizada de Requisitos de Trámites Municipales
+  type: Web Application
+  description: Plataforma web para consultar requisitos de trámites municipales mediante lenguaje natural.
+
+technology:
+  frontend:
+    framework: Next.js
+    language: TypeScript
+    styling:
+      - Tailwind CSS
+    state_management:
+      - Zustand
+
+  backend:
+    framework: NestJS
+    language: TypeScript
+    orm:
+      - Prisma
+
+  database:
+    engine: SQLite
+    reason: Base de datos ligera para práctica local. PostgreSQL queda como opción futura.
+
+  ai:
+    provider: Simulated NLP Module
+    future_provider: OpenAI
+    reason: No se utilizará una API real de OpenAI en esta práctica.
+    capabilities:
+      - Keyword-based Intent Detection
+      - Simulated Tramite Identification
+      - Conversational Context
+      - Clarification Handling
+      - Controlled Fallback Responses
+
+  testing:
+    frontend:
+      - Jest
+      - React Testing Library
+    backend:
+      - Jest
+      - Supertest
+    integration:
+      - TestContainers
+
+  deployment:
+    environment:
+      - Local
+    future_frontend:
+      - Vercel
+    future_backend:
+      - Docker
+      - Render
+    future_database:
+      - PostgreSQL
+
+scope: |
+  Para la práctica APE 06 no se utilizará una API real de OpenAI.
+  Se implementará un módulo NLP simulado basado en palabras clave y reglas simples.
+  La integración con OpenAI queda documentada como mejora futura.
+  El objetivo principal es demostrar el flujo SDD completo: propuesta, especificación, diseño, tareas, código, pruebas y validación.
+
+context: |
+  Proyecto enfocado en la consulta automatizada de requisitos de trámites municipales mediante lenguaje natural.
+
+  El sistema busca ayudar a los ciudadanos a consultar información oficial sobre trámites municipales, evitando visitas innecesarias, reduciendo dudas frecuentes y mejorando el acceso a la información pública.
+
+  Actores:
+  - Ciudadano
+  - Administrador GAD
+  - Funcionario Municipal
+  - Asistente Virtual
+
+  Dominio:
+  - Consulta de trámites municipales mediante lenguaje natural.
+  - Identificación automática del trámite solicitado mediante reglas simples y palabras clave.
+  - Visualización de requisitos oficiales y actualizados desde una base de conocimiento local.
+  - Solicitud de aclaraciones cuando la consulta sea ambigua.
+  - Escalamiento a atención humana cuando la consulta no pueda resolverse automáticamente.
+  - Gestión contextual de conversación durante la sesión activa.
+  - Sugerencia de trámites relacionados.
+  - Restricción de respuestas al dominio municipal.
+  - Actualización de la base de conocimiento por parte del Administrador GAD.
+  - Manejo de fallos NLP mediante respuestas genéricas controladas.
+
+  Requisitos funcionales principales:
+  - RF01: Consulta de trámites municipales.
+  - RF02: Visualización de requisitos oficiales.
+  - RF03: Identificación automática del trámite.
+  - RF04: Solicitud de aclaraciones.
+  - RF05: Escalamiento a atención humana.
+  - RF06: Gestión contextual de conversación.
+  - RF07: Sugerencia de trámites relacionados.
+  - RF08: Restricción al dominio municipal.
+  - RF09: Actualización de base de conocimiento.
+  - RF10: Manejo de fallos NLP.
+  - RF11: Consulta de costos, horarios o tiempos estimados si aplica al alcance de la práctica.
+
+  Requisitos no funcionales:
+  - RNF01: Tiempo de respuesta menor a 3 segundos.
+  - RNF02: Disponibilidad 24/7 como objetivo futuro; en la práctica se valida ejecución local.
+  - RNF03: Cumplimiento de LOPDP para protección de datos personales.
+  - RNF04: Usabilidad para ciudadanos.
+  - RNF05: Minimización de respuestas inventadas, priorizando información oficial.
+  - RNF06: Arquitectura modular y mantenible.
+
+  Arquitectura:
+  - Cliente web desarrollado con Next.js, TypeScript, Tailwind CSS y Zustand.
+  - Backend desarrollado con NestJS y TypeScript.
+  - API REST para comunicación entre frontend y backend.
+  - Base de datos SQLite para práctica local.
+  - Prisma ORM para acceso a datos.
+  - Módulo NLP simulado para detección de intención e identificación de trámites.
+  - OpenAI API queda como mejora futura.
+  - Comunicación mediante HTTP local en desarrollo.
+  - Despliegue local para la práctica.
+
+  Principios de diseño y desarrollo:
+  - Clean Architecture.
+  - SOLID.
+  - Domain Driven Design.
+  - Modularidad.
+  - Separación de responsabilidades.
+  - UML 2.5.
+  - C4 Model.
+  - ADR para decisiones arquitectónicas.
+  - Pruebas unitarias, de integración y validación funcional.
+  - Trazabilidad entre requisitos, especificaciones, diseño, tareas, código y pruebas.
+
+  PROCESO SDD OBLIGATORIO:
+  Para toda nueva funcionalidad o cambio:
+
+  1. Ejecutar proceso de descubrimiento de requisitos.
+  2. Utilizar grill-me skill para aclarar requisitos.
+  3. Realizar al menos 5 preguntas de aclaración cuando existan dudas.
+  4. No generar spec.md sin aprobación explícita del proposal.
+  5. No generar design.md sin aprobación explícita del spec.
+  6. No generar tasks.md sin aprobación explícita del design.
+  7. Detenerse después de cada artefacto y solicitar validación del usuario.
+  8. Mantener trazabilidad entre RF/RNF, escenarios Gherkin, diseño, tareas, código y pruebas.
+  9. No implementar funcionalidades fuera del alcance aprobado.
+  10. Registrar discrepancias encontradas entre especificación e implementación.
+
+rules:
+  proposal:
+    - Must use grill-me skill
+    - Must ask clarification questions before generating proposal
+    - Must wait for user approval before finalizing proposal
+    - Keep proposals under 500 words
+    - Always include a "Non-goals" section
+    - Analizar impacto sobre RF01-RF11 y RNF01-RNF06
+    - Identificar actores afectados
+    - Mantener coherencia con el dominio municipal
+    - Definir claramente alcance, objetivos, riesgos y criterios de éxito
+    - No proponer funcionalidades que no correspondan a trámites municipales
+    - Indicar que el módulo NLP será simulado y que OpenAI queda como mejora futura
+
+  specs:
+    - Must use gherkin-authoring skill
+    - Must wait for proposal approval
+    - Must not generate design automatically
+    - Utilizar criterios de aceptación en formato Gherkin
+    - Trazar historias de usuario con RF y RNF
+    - Incluir escenarios Given, When, Then
+    - Cubrir flujo principal, flujos alternativos y manejo de errores
+    - Incluir escenarios para consulta válida, consulta ambigua, consulta fuera de dominio, trámite no encontrado y fallo NLP
+    - No modificar requisitos aprobados sin solicitar validación
+
+  designs:
+    - Must wait for spec approval
+    - Must use c4-architecture skill
+    - Must use architectural-decision-records skill
+    - Must use uml skill
+    - Mantener consistencia con UML 2.5
+    - Utilizar diagramas C4 cuando corresponda
+    - Documentar decisiones arquitectónicas mediante ADR
+    - Mantener separación de responsabilidades
+    - Reflejar arquitectura Next.js + NestJS + SQLite + Prisma + NLP simulado
+    - Indicar PostgreSQL y OpenAI como mejoras futuras
+    - Incluir modelo de dominio con Ciudadano, Consulta, Tramite, Requisito, BaseDeConocimiento, AsistenteVirtual y FuncionarioMunicipal
+    - Incluir diagramas de secuencia para consulta válida y consulta ambigua/escalamiento
+    - Explicar validaciones, manejo de errores y restricciones del dominio municipal
+
+  tasks:
+    - Must wait for design approval
+    - Descomponer en tareas de maximo 30 minutos de implementacion
+    - Separar tareas de backend NestJS y frontend Next.js cuando el cambio sea transversal
+    - Incluir tarea de configuracion de SQLite y Prisma
+    - Incluir tarea de carga de datos simulados de trámites municipales
+    - Incluir tarea de implementacion del módulo NLP simulado
+    - Incluir tarea de actualizacion de pruebas unitarias con Jest
+    - Incluir tarea de pruebas de backend con Supertest
+    - Incluir tarea de pruebas de frontend con React Testing Library si se modifica UI
+    - Verificar que las tareas que afectan el dominio no violen las reglas de negocio criticas
+    - Agregar tarea de verificacion cross-browser para cambios de UI
+    - Actualizar diagramas UML afectados por el cambio
+    - Incluir tarea de analisis de coherencia entre spec, design, tasks, codigo y pruebas
+    - Incluir tarea para documentar conclusiones y lecciones aprendidas
+    - Marcar tareas completadas solo cuando exista evidencia de implementación o prueba
+
+skills:
+  - grill-me
+  - gherkin-authoring
+  - c4-architecture
+  - architectural-decision-records
+  - uml
+
+expected_outputs:
+  part_1_configuration:
+    - Documentos de especificaciones con contexto del proyecto
+    - Estructura inicial del proyecto con OpenSpec/OpenCode
+    - Configuracion del flujo SDD
+    - Evidencia de instalacion y version de herramientas
+
+  part_2_spec_transformation:
+    - proposal.md
+    - spec.md
+    - design.md
+    - tasks.md
+    - Historias de usuario
+    - Criterios de aceptacion Gherkin
+    - Modelo de dominio
+    - Diagramas C4 y UML
+    - ADR de decisiones arquitectonicas
+
+  part_3_implementation_validation:
+    - Codigo fuente generado o asistido por IA
+    - Implementacion de logica de negocio
+    - Integracion de capas frontend/backend
+    - Validaciones del dominio municipal
+    - Pruebas unitarias e integracion
+    - Documento de analisis de coherencia
+    - Documento de conclusiones y lecciones aprendidas
+    - Evidencias para video o demostracion presencial
+
+quality_controls:
+  traceability:
+    - Cada RF debe tener al menos un escenario Gherkin asociado
+    - Cada escenario Gherkin debe relacionarse con una tarea
+    - Cada tarea implementada debe tener codigo o evidencia
+    - Cada comportamiento critico debe tener prueba asociada
+
+  validation:
+    - Validar consulta vacia
+    - Validar consulta ambigua
+    - Validar consulta fuera del dominio municipal
+    - Validar tramite no encontrado
+    - Validar fallo controlado del modulo NLP simulado
+    - Validar respuesta con requisitos oficiales desde la base de conocimiento local
+
+  documentation:
+    - Mantener actualizado proposal.md
+    - Mantener actualizado spec.md
+    - Mantener actualizado design.md
+    - Mantener actualizado tasks.md
+    - Registrar discrepancias entre especificacion e implementacion
+    - Documentar correcciones aplicadas
+    
