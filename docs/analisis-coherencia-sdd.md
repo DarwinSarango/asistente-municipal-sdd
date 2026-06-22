@@ -48,7 +48,14 @@ Artefactos revisados:
 
 ## Evidencia de Validación Reciente
 
-- `npm run test:backend`: 4 suites, 24 pruebas aprobadas.
-- `npm run test:backend:e2e`: 1 suite, 6 pruebas aprobadas.
-- `npm run test:frontend`: 1 suite, 9 pruebas aprobadas.
+- `npm run test:backend`: 5 suites, 30 pruebas aprobadas.
+- `npm run test:backend:e2e`: 2 suites, 10 pruebas aprobadas.
+- `npm run test:frontend`: 2 suites, 15 pruebas aprobadas.
 - `npm run build`: backend NestJS y frontend Next.js compilan correctamente.
+
+## Coherencia Agregada Para RF09
+
+- `GET /tramites`, `POST /tramites`, `PUT /tramites/:id` y `DELETE /tramites/:id` están documentados en `docs/apis-tramites.md` y diseñados en `openspec/changes/add-tramites-crud/design.md`.
+- El backend implementa `TramitesModule`, `TramitesController`, `TramitesService` y `TramitesRepository`.
+- El frontend implementa la ruta `/admin/tramites` con listado, creación, edición y borrado lógico.
+- La API administrativa sin login está documentada como simulada para práctica local y no apta para producción.

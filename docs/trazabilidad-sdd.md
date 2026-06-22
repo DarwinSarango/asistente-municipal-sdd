@@ -14,6 +14,7 @@
 | RNF04 | Usabilidad | 4.1, 4.8, 7.5 | UI responsive |
 | RNF05 | No inventar información | 3.12, 3.15, 5.7 | Respuestas controladas |
 | RNF06 | Modularidad | 3.1-3.15 | Módulo NestJS por servicios |
+| RF09, RF01, RF02, RF03, RF10, RF11 | Administración CRUD de trámites y efecto inmediato en NLP | `add-tramites-crud` 1.1-7.8 | `TramitesModule`, `TramitesAdmin`, `/tramites`, pruebas Jest/Supertest/RTL |
 
 ## Discrepancias
 
@@ -25,6 +26,7 @@
 - Se filtraron tokens genéricos del nombre de trámites en `SimulatedNlpService` para evitar falsos positivos como consultas fuera de dominio que coincidían con palabras comunes.
 - Se aisló el estado de Zustand en pruebas frontend para evitar contaminación entre escenarios.
 - Se fijó ESLint en v8 para compatibilidad con `eslint-config-next` de Next.js 14.
+- Se agregó API administrativa simulada sin login para RF09 y se documentó como no apta para producción.
 
 ## Conclusiones y Lecciones Aprendidas
 
@@ -42,3 +44,11 @@
 - `npm run test:backend:e2e`: 1 suite, 5 pruebas aprobadas con Supertest.
 - `npm run test:frontend`: 1 suite, 6 pruebas aprobadas con React Testing Library.
 - `npm run build`: backend NestJS y frontend Next.js compilan correctamente.
+
+## CRUD Administrativo de Trámites
+
+- La implementación de RF09 agrega `GET /tramites`, `POST /tramites`, `PUT /tramites/:id` y `DELETE /tramites/:id`.
+- `DELETE /tramites/:id` realiza borrado lógico con `activo=false`.
+- La UI administrativa está disponible en `/admin/tramites`.
+- La API administrativa no tiene login por alcance de práctica local; no debe considerarse segura para producción.
+- Evidencia CRUD: `npm run db:generate` aprobado, `npm run test:backend` con 5 suites y 30 pruebas aprobadas, `npm run test:backend:e2e` con 2 suites y 10 pruebas aprobadas, `npm run test:frontend` con 2 suites y 15 pruebas aprobadas, `npm run build` aprobado.

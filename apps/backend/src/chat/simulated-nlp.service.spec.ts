@@ -64,4 +64,9 @@ describe('SimulatedNlpService', () => {
     expect(result.status).toBe('error');
     expect(result.matches).toEqual([]);
   });
+
+  it('excluye tramites inactivos porque repository solo entrega activos', async () => {
+    const result = await serviceWith([{ id: 'activo', nombre: 'Servicio vigente', keywords: [{ valor: 'vigente', peso: 3 }], requisitos: [] }]).identify('tramite municipal retirado');
+    expect(result.status).not.toBe('matched');
+  });
 });
