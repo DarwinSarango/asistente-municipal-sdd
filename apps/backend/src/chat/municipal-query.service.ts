@@ -1,20 +1,40 @@
-import { Injectable } from '@nestjs/common';
+import { Inject, Injectable } from '@nestjs/common';
 import { ConversationSessionService } from './conversation-session.service';
+import { IntentClassifier } from './intent-classifier';
 import { KnowledgeBaseRepository } from './knowledge-base.repository';
 import { MunicipalResponseFactory } from './municipal-response.factory';
-import { SimulatedNlpService } from './simulated-nlp.service';
+import { INlpService, NLP_SERVICE } from './interfaces/nlp-service.interface';
 import { TramiteDto } from './types';
 
 @Injectable()
 export class MunicipalQueryService {
+  private readonly classifier = new IntentClassifier();
+
   constructor(
-    private readonly nlp: SimulatedNlpService,
+    @Inject(NLP_SERVICE) private readonly nlp: INlpService,
     private readonly sessions: ConversationSessionService,
     private readonly repository: KnowledgeBaseRepository,
     private readonly responses: MunicipalResponseFactory
   ) {}
 
   async process(sessionId: string, message: string) {
+    const normalizedText = this.classifier.normalize(message);
+    if (!normalizedText) return this.responses.empty();
+
+    const intention = this.classifier.classify(normalizedText);
+
+    if (intention === 'greeting') return this.responses.greeting(await this.availableOptions());
+    if (intention === 'out_of_scope') return this.responses.outOfDomain();
+
+    if (intention === 'definition_request') {
+      const tramite = await this.findTramiteForDefinition(normalizedText);
+      if (!tramite) return this.responses.notFound(await this.availableOptions());
+      const dto = this.toDto(tramite);
+      const definition = await this.nlp.generateDefinition(dto.nombre, dto.descripcion);
+      return this.responses.definition(dto, definition, { source: 'nlp_definition', normalizedText });
+    }
+
+    // municipal_query: use NLP service (Gemini or keyword fallback)
     const result = await this.nlp.identify(message);
     if (result.status === 'empty') return this.responses.empty();
     if (result.status === 'greeting') return this.responses.greeting(await this.availableOptions());
@@ -30,7 +50,27 @@ export class MunicipalQueryService {
     const tramite = await this.repository.findTramiteById(match.tramiteId);
     if (!tramite) return this.responses.notFound(await this.availableOptions());
     await this.sessions.resolve(sessionId, tramite.id);
-    return this.responses.answer(this.toDto(tramite), { score: match.score, normalizedText: result.normalizedText, source: 'simulated_knowledge_base' });
+    const dto = this.toDto(tramite);
+    const responseText = await this.nlp.generateMunicipalResponse(dto);
+    return this.responses.answer(dto, responseText, { score: match.score, normalizedText: result.normalizedText, source: 'gemini_nlp' });
+  }
+
+  private async findTramiteForDefinition(normalizedText: string) {
+    const searchTerm = this.classifier.extractSearchTerm(normalizedText);
+    if (!searchTerm) return null;
+
+    const tramites = await this.repository.findActiveTramites();
+
+    const matched = tramites.find((t) => {
+      const nameNormalized = this.classifier.normalize(t.nombre);
+      return nameNormalized.includes(searchTerm) || searchTerm.includes(nameNormalized);
+    });
+
+    if (matched) return matched;
+
+    return tramites.find((t) =>
+      t.keywords.some((k) => this.classifier.normalize(k.valor) === searchTerm)
+    ) ?? null;
   }
 
   private async availableOptions() {

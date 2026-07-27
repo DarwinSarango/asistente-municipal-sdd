@@ -3,11 +3,21 @@ import { ChatResponse, NlpMatch, TramiteDto } from './types';
 
 @Injectable()
 export class MunicipalResponseFactory {
-  answer(tramite: TramiteDto, trace: Record<string, unknown>): ChatResponse {
+  answer(tramite: TramiteDto, message: string, trace: Record<string, unknown>): ChatResponse {
     return {
       type: 'answer',
-      message: `Para el trámite ${tramite.nombre}, los requisitos son:`,
+      message,
       tramite,
+      options: [],
+      trace
+    };
+  }
+
+  definition(tramite: TramiteDto, message: string, trace: Record<string, unknown>): ChatResponse {
+    return {
+      type: 'definition',
+      message,
+      tramite: { ...tramite, costo: null, horario: null, tiempoEstimado: null, requisitos: [] },
       options: [],
       trace
     };
@@ -26,7 +36,7 @@ export class MunicipalResponseFactory {
   escalation(): ChatResponse {
     return {
       type: 'escalation',
-      message: 'No fue posible aclarar el trámite después de 3 intentos. Te recomendamos contactar la ventanilla municipal simulada al correo atencion@gad.local o al teléfono 1800-MUNICIPIO.',
+      message: 'No fue posible aclarar el trámite después de 3 intentos. Te recomendamos contactar la ventanilla municipal al correo atencion@gad.local o al teléfono 1800-MUNICIPIO.',
       tramite: null,
       options: [],
       trace: { reason: 'clarification_attempts_exceeded' }
@@ -52,7 +62,7 @@ export class MunicipalResponseFactory {
   }
 
   notFound(options: Array<{ id: string; nombre: string }>): ChatResponse {
-    return { type: 'not_found', message: 'El trámite municipal consultado no está disponible en la base de conocimiento simulada. Puedes consultar uno de los trámites disponibles o contactar atención municipal.', tramite: null, options, trace: { reason: 'not_found' } };
+    return { type: 'not_found', message: 'El trámite municipal consultado no está disponible actualmente. Puedes consultar uno de los trámites disponibles o contactar atención municipal.', tramite: null, options, trace: { reason: 'not_found' } };
   }
 
   empty(): ChatResponse {

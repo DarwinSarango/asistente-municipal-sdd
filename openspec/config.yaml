@@ -57,7 +57,7 @@ technology:
       - PostgreSQL
 
 scope: |
-  Para la práctica APE 06 no se utilizará una API real de OpenAI.
+  Para la práctica no se utilizará una API real de OpenAI.
   Se implementará un módulo NLP simulado basado en palabras clave y reglas simples.
   La integración con OpenAI queda documentada como mejora futura.
   El objetivo principal es demostrar el flujo SDD completo: propuesta, especificación, diseño, tareas, código, pruebas y validación.
@@ -204,7 +204,6 @@ skills:
   - grill-me
   - gherkin-authoring
   - c4-architecture
-  - architectural-decision-records
   - uml
 
 expected_outputs:

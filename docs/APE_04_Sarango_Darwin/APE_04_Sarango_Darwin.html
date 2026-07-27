@@ -1,0 +1,1963 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>ape_04_sarango_darwin</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="APE_04_Sarango_Darwin_files/libs/clipboard/clipboard.min.js"></script>
+<script src="APE_04_Sarango_Darwin_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="APE_04_Sarango_Darwin_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="APE_04_Sarango_Darwin_files/libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="APE_04_Sarango_Darwin_files/libs/quarto-html/popper.min.js"></script>
+<script src="APE_04_Sarango_Darwin_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="APE_04_Sarango_Darwin_files/libs/quarto-html/anchor.min.js"></script>
+<link href="APE_04_Sarango_Darwin_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="APE_04_Sarango_Darwin_files/libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="APE_04_Sarango_Darwin_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="APE_04_Sarango_Darwin_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="APE_04_Sarango_Darwin_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<section id="ape_04_sarango_darwin.pdf-markdown-extract" class="level1">
+<h1>APE_04_Sarango_Darwin.pdf — Markdown extract</h1>
+<section id="what-this-file-is-markdown-vs.-the-original-pdf" class="level2">
+<h2 class="anchored" data-anchor-id="what-this-file-is-markdown-vs.-the-original-pdf">What this file is (Markdown vs.&nbsp;the original PDF)</h2>
+<ul>
+<li><strong>Text, headings, lists, and tables</strong> from all 22 page(s) are captured as Markdown below — read these directly.</li>
+<li><strong>Images, figures, charts, diagrams, and photos are NOT embedded.</strong> Each is replaced, at its position in the text, by a placeholder token such as <code>[[fig:p4:1]]</code> that carries its page number.</li>
+<li>The original is preserved alongside this file as <code>APE_04_Sarango_Darwin.pdf</code> (SHA-256 <code>2f4bb0d39a050ca0…</code>).</li>
+</ul>
+</section>
+<section id="how-to-view-a-visual" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-view-a-visual">How to view a visual</h2>
+<p>When a question needs the actual pixels of a figure (not just its caption), find its <code>[[fig:p&lt;page&gt;:…]]</code> placeholder, note the page number, then render that one page and read the resulting PNG:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="st">"C:/Users/Usuario iTC/Desktop/asistente-municipal-sdd/.agents/skills/read-pdfs/scripts/render_page.py"</span> <span class="st">"C:/Users/Usuario iTC/Desktop/asistente-municipal-sdd/docs/APE_04_Sarango_Darwin"</span> <span class="op">&lt;</span>page<span class="op">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Rendering one page costs far fewer tokens than ingesting the whole PDF, so render only the pages you actually need to see.</p>
+</section>
+<section id="figure-image-index" class="level2">
+<h2 class="anchored" data-anchor-id="figure-image-index">Figure &amp; image index</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Placeholder</th>
+<th>Page</th>
+<th>Caption / note</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>[[fig:p1:1]]</code></td>
+<td>1</td>
+<td>image, no caption</td>
+</tr>
+<tr class="even">
+<td><code>[[fig:p2:1]]</code></td>
+<td>2</td>
+<td>image, no caption</td>
+</tr>
+<tr class="odd">
+<td><code>[[fig:p3:1]]</code></td>
+<td>3</td>
+<td>image, no caption</td>
+</tr>
+<tr class="even">
+<td><code>[[fig:p4:1]]</code></td>
+<td>4</td>
+<td>image, no caption</td>
+</tr>
+<tr class="odd">
+<td><code>[[fig:p5:1]]</code></td>
+<td>5</td>
+<td>image, no caption</td>
+</tr>
+<tr class="even">
+<td><code>[[fig:p6:1]]</code></td>
+<td>6</td>
+<td>image, no caption</td>
+</tr>
+<tr class="odd">
+<td><code>[[fig:p7:1]]</code></td>
+<td>7</td>
+<td>image, no caption</td>
+</tr>
+<tr class="even">
+<td><code>[[fig:p8:1]]</code></td>
+<td>8</td>
+<td>image, no caption</td>
+</tr>
+<tr class="odd">
+<td><code>[[fig:p9:1]]</code></td>
+<td>9</td>
+<td>image, no caption</td>
+</tr>
+<tr class="even">
+<td><code>[[fig:p10:1]]</code></td>
+<td>10</td>
+<td>image, no caption</td>
+</tr>
+<tr class="odd">
+<td><code>[[fig:p11:1]]</code></td>
+<td>11</td>
+<td>image, no caption</td>
+</tr>
+<tr class="even">
+<td><code>[[fig:p12:1]]</code></td>
+<td>12</td>
+<td>image, no caption</td>
+</tr>
+<tr class="odd">
+<td><code>[[fig:p13:1]]</code></td>
+<td>13</td>
+<td>image, no caption</td>
+</tr>
+<tr class="even">
+<td><code>[[fig:p14:1]]</code></td>
+<td>14</td>
+<td>image, no caption</td>
+</tr>
+<tr class="odd">
+<td><code>[[fig:p15:1]]</code></td>
+<td>15</td>
+<td>image, no caption</td>
+</tr>
+<tr class="even">
+<td><code>[[fig:p16:1]]</code></td>
+<td>16</td>
+<td>image, no caption</td>
+</tr>
+<tr class="odd">
+<td><code>[[fig:p17:1]]</code></td>
+<td>17</td>
+<td>image, no caption</td>
+</tr>
+<tr class="even">
+<td><code>[[fig:p18:1]]</code></td>
+<td>18</td>
+<td>image, no caption</td>
+</tr>
+<tr class="odd">
+<td><code>[[fig:p19:1]]</code></td>
+<td>19</td>
+<td>image, no caption</td>
+</tr>
+<tr class="even">
+<td><code>[[fig:p20:1]]</code></td>
+<td>20</td>
+<td>image, no caption</td>
+</tr>
+<tr class="odd">
+<td><code>[[fig:p21:1]]</code></td>
+<td>21</td>
+<td>image, no caption</td>
+</tr>
+<tr class="even">
+<td><code>[[fig:p22:1]]</code></td>
+<td>22</td>
+<td>image, no caption</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="caveats" class="level2">
+<h2 class="anchored" data-anchor-id="caveats">Caveats</h2>
+<ul>
+<li>Scanned / image-only pages have little or no text here — render them to read.</li>
+<li>Vector charts may have no extractable text; the caption is captured but the chart itself needs a render.</li>
+<li>Complex multi-column or heavily designed layouts may reflow; render the page to confirm exact layout.</li>
+</ul>
+<hr>
+<!-- ===== PAGE 1 of 22 ===== -->
+</section>
+<section id="page-1" class="level2">
+<h2 class="anchored" data-anchor-id="page-1">Page 1</h2>
+<p>⚠ [[fig:p1:1]] — image(s) on this page without a caption; render page 1 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+</section>
+</section>
+<section id="reporte-técnico-de-actividades-práctico-experimentales-nro.-004" class="level1">
+<h1><strong>Reporte Técnico de Actividades Práctico-Experimentales</strong> Nro. 004</h1>
+<section id="datos-de-identificación-del-estudiante-y-la-práctica" class="level2">
+<h2 class="anchored" data-anchor-id="datos-de-identificación-del-estudiante-y-la-práctica"><strong>1. Datos de Identificación del Estudiante y la Práctica</strong></h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Nombre del estudiante(s)</strong></th>
+<th>Darwin Andrés Sarango Soto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Asignatura</strong></td>
+<td>Software Engineering Models</td>
+</tr>
+<tr class="even">
+<td><strong>Ciclo</strong></td>
+<td>7 A</td>
+</tr>
+<tr class="odd">
+<td><strong>Unidad</strong></td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td><strong>Resultado de aprendizaje de la unidad</strong></td>
+<td>R2. Aplica modelos de ciclo de vida de software, bajo<br>los<br>principios<br>de<br>solidaridad,<br>transparencia,<br>responsabilidad y honestidad.</td>
+</tr>
+<tr class="odd">
+<td><strong>Título de la Práctica</strong></td>
+<td>Modelado asistido de modelos estructurales y de<br>comportamiento para proyectos de software</td>
+</tr>
+<tr class="even">
+<td><strong>Nombre del Docente</strong></td>
+<td>Wilman Patricio Chamba Zaragocín</td>
+</tr>
+<tr class="odd">
+<td><strong>Fecha</strong></td>
+<td>27 mayo 2026</td>
+</tr>
+<tr class="even">
+<td><strong>Horario</strong></td>
+<td>07h30 – 09h30 (J); 09h30 – 13h30 (V)</td>
+</tr>
+<tr class="odd">
+<td><strong>Lugar</strong></td>
+<td>Aula</td>
+</tr>
+<tr class="even">
+<td><strong>Tiempo planificado en el Sílabo</strong></td>
+<td>4 horas</td>
+</tr>
+<tr class="odd">
+<td><strong>Organización colaborativa</strong></td>
+<td>Individual<br><strong>Nro:</strong></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="objetivos-de-la-práctica" class="level2">
+<h2 class="anchored" data-anchor-id="objetivos-de-la-práctica"><strong>2. Objetivo(s) de la Práctica</strong></h2>
+<ul>
+<li><p>Analizar los requisitos funcionales, no funcionales y el modelo de dominio del proyecto integrador para estructurar especificaciones técnicas (prompts) orientadas a herramientas de IA.Especificar los requisitos funcionales y no funcionales del sistema mediante técnicas de modelado estructurado.</p></li>
+<li><p>Generar diagramas UML (casos de uso, secuencia, estados, clases, despliegue) utilizando asistentes de IA basados en lenguaje natural (PlantUML, Mermaid, StartUML etc.).</p></li>
+<li><p>Comparar los modelos generados por IA con la lógica esperada del dominio del problema, identificando discrepancias, omisiones o errores.</p></li>
+<li><p>Evaluar críticamente la precisión y utilidad de las herramientas de IA en el proceso de modelado de software.</p></li>
+<li><p>Reflexionar sobre el rol del ingeniero de software como validador y corrector de modelos generados automáticamente.</p></li>
+</ul>
+</section>
+<section id="materiales-reactivos-equipos-y-herramientas" class="level2">
+<h2 class="anchored" data-anchor-id="materiales-reactivos-equipos-y-herramientas"><strong>3. Materiales, Reactivos, Equipos y Herramientas</strong></h2>
+<ul>
+<li><p>Documentación del Proyecto Integrador (Modelo conceptual o dominio y lista de requisitos).</p></li>
+<li><p>Guía de sintaxis para PlantUML y Mermaid de UML.</p></li>
+<li><p>Documentación de UML</p></li>
+<li><p>Manual de ingeniería de prompts para diseño de software.</p></li>
+<li><p>Artículos sobre la eficacia de los LLMs en el modelado UML.</p></li>
+</ul>
+<!-- ===== PAGE 2 of 22 ===== -->
+</section>
+<section id="page-2" class="level2">
+<h2 class="anchored" data-anchor-id="page-2">Page 2</h2>
+<p>⚠ [[fig:p2:1]] — image(s) on this page without a caption; render page 2 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+</section>
+<section id="procedimiento-metodología-ejecutada" class="level2">
+<h2 class="anchored" data-anchor-id="procedimiento-metodología-ejecutada"><strong>4. Procedimiento / Metodología Ejecutada</strong></h2>
+<p><strong>Metodología de aprendizaje:</strong> Se aplicará la metodología de Aprendizaje Basado en Proyectos (ABPr), ya que los estudiantes trabajarán directamente sobre el núcleo técnico de su proyecto integrador.</p>
+<section id="fase-de-inicio-duración-estimada-10-minutos" class="level4">
+<h4 class="anchored" data-anchor-id="fase-de-inicio-duración-estimada-10-minutos"><strong>Fase de inicio (Duración estimada: 10 minutos):</strong></h4>
+<ul>
+<li><p>Presentación de la práctica y explicación de los objetivos.</p></li>
+<li><p>Contextualización: El flujo de trabajo “Model-as-Code” y cómo la IA puede acelerar la creación de artefactos de diseño.</p></li>
+<li><p>Preparación de Insumos: Los equipos organizan sus requisitos y el diagrama de clases base para alimentar a la IA.</p></li>
+</ul>
+</section>
+<section id="fase-de-desarrollo-duración-estimada-3-horas" class="level4">
+<h4 class="anchored" data-anchor-id="fase-de-desarrollo-duración-estimada-3-horas"><strong>Fase de desarrollo (Duración estimada: 3 horas):</strong></h4>
+<ul>
+<li><p><strong>Ingeniería de Prompts para Modelado:</strong> Creación de prompts que incluyan el rol, el contexto, los requisitos, tarea y el formato de salida deseado o que describan la lógica de negocio y soliciten código en formato PlantUML, Mermaid o StartUML. <strong>Ejemplo prompt:</strong> <em>“Actúa como un experto en UML. A partir de los siguientes requisitos: [lista de requisitos] y el modelo de dominio con clases: [listado de clases], genera el código PlantUML para un diagrama de casos de uso. Incluye actores y relaciones.”</em></p></li>
+<li><p><strong>Generación de Diagramas de Comportamiento:</strong> Cada estudiante/equipo utiliza un asistente de IA para generar los siguientes diagramas de comportamiento a partir de los requisitos y el modelo de dominio:</p>
+<ul>
+<li><p><strong>Diagrama de casos de uso</strong> : identificar actores, casos de uso y relaciones.</p></li>
+<li><p><strong>Diagramas de secuencia:</strong> para al menos dos casos de uso críticos, mostrando la interacción entre objetos.</p></li>
+<li><p><strong>Diagrama de estados</strong> : para una clase con comportamiento complejo (por ejemplo, “Reserva” o “Pedido”).</p></li>
+</ul></li>
+<li><p><strong>Generación de Diagramas Estructurales:</strong> Similarmente, se generan diagramas estructurales:</p>
+<ul>
+<li><p>Diagrama de clases completo: a partir del modelo de dominio inicial, la IA puede enriquecerlo con atributos, métodos y relaciones adicionales.</p></li>
+<li><p>Diagrama de despliegue: basado en los requisitos no funcionales (arquitectura, nodos, componentes).</p></li>
+</ul></li>
+</ul>
+</section>
+<section id="análisis-de-discrepancias" class="level4">
+<h4 class="anchored" data-anchor-id="análisis-de-discrepancias"><strong>Análisis de Discrepancias:</strong></h4>
+<ul>
+<li><p>Cada equipo/estudiante debe comparar los diagramas generados por IA con la lógica esperada del negocio y los requisitos.</p></li>
+<li><p>Identificar:</p>
+<ul>
+<li><p>Elementos correctos generados por IA.</p></li>
+<li><p>Omisiones, errores o ambigüedades.</p></li>
+<li><p>Diferencias entre los modelos generados y el modelo de dominio original.</p></li>
+<li><p>Registran sus hallazgos en una tabla comparativa (por ejemplo: “Diagrama de casos de uso – IA vs.&nbsp;Esperado – Observaciones”).</p></li>
+</ul></li>
+<li><p>Reflexionan sobre las posibles causas de las discrepancias (calidad del prompt, limitaciones de la IA, complejidad del dominio, corrección de errores si hubieron).</p></li>
+</ul>
+</section>
+</section>
+<section id="resultados" class="level2">
+<h2 class="anchored" data-anchor-id="resultados"><strong>5. Resultados</strong></h2>
+<p><strong>Tema:</strong> Arquitectura de un asistente virtual basado en NLP para la consulta automatizada de requisitos de trámites municipales.</p>
+<section id="descripción-del-problema" class="level3">
+<h3 class="anchored" data-anchor-id="descripción-del-problema"><strong>5.1 Descripción del Problema</strong></h3>
+<section id="requisitos-funcionales-y-no-funcionales" class="level4">
+<h4 class="anchored" data-anchor-id="requisitos-funcionales-y-no-funcionales"><strong>5.1.2 Requisitos Funcionales y No Funcionales</strong></h4>
+<!-- ===== PAGE 3 of 22 ===== -->
+</section>
+</section>
+</section>
+<section id="page-3" class="level2">
+<h2 class="anchored" data-anchor-id="page-3">Page 3</h2>
+<p>⚠ [[fig:p3:1]] — image(s) on this page without a caption; render page 3 to view.</p>
+<p><strong>FEIRNNR - Carrera de Computación</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Requisitos Funcionales</strong></th>
+<th><strong>:</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Número de requisito</td>
+<td>RF01</td>
+</tr>
+<tr class="even">
+<td>Nombre de requisito</td>
+<td>Consulta de trámites municipales</td>
+</tr>
+<tr class="odd">
+<td>Tipo</td>
+<td>Funcional</td>
+</tr>
+<tr class="even">
+<td>Descripción del<br>requerimiento</td>
+<td>El sistema debe permitir a los ciudadanos consultar información sobre<br>trámites municipales mediante lenguaje natural.</td>
+</tr>
+<tr class="odd">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+<tr class="even">
+<td>Número de requisito</td>
+<td>RF02</td>
+</tr>
+<tr class="odd">
+<td>Nombre de requisito</td>
+<td>Visualización de requisitos oficiales</td>
+</tr>
+<tr class="even">
+<td>Tipo</td>
+<td>Funcional</td>
+</tr>
+<tr class="odd">
+<td>Descripción del<br>requerimiento</td>
+<td>El sistema debe mostrar únicamente requisitos oficiales y actualizados<br>para cada trámite municipal.</td>
+</tr>
+<tr class="even">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+<tr class="odd">
+<td>Número de requisito</td>
+<td>RF03</td>
+</tr>
+<tr class="even">
+<td>Nombre de requisito</td>
+<td>Identificación automática del trámite</td>
+</tr>
+<tr class="odd">
+<td>Tipo</td>
+<td>Funcional</td>
+</tr>
+<tr class="even">
+<td>Descripción del<br>requerimiento</td>
+<td>El sistema debe identificar automáticamente el trámite solicitado a partir<br>de la consulta realizada por el ciudadano.</td>
+</tr>
+<tr class="odd">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+<tr class="even">
+<td>Número de requisito</td>
+<td>RF04</td>
+</tr>
+<tr class="odd">
+<td>Nombre de requisito</td>
+<td>Solicitud de aclaraciones</td>
+</tr>
+<tr class="even">
+<td>Tipo</td>
+<td>Funcional</td>
+</tr>
+</tbody>
+</table>
+<!-- ===== PAGE 4 of 22 ===== -->
+</section>
+<section id="page-4" class="level2">
+<h2 class="anchored" data-anchor-id="page-4">Page 4</h2>
+<p>⚠ [[fig:p4:1]] — image(s) on this page without a caption; render page 4 to view.</p>
+<p><strong>FEIRNNR - Carrera de Computación</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Descripción del<br>requerimiento</th>
+<th>El sistema debe solicitar información adicional cuando la consulta del<br>usuario sea ambigua o incompleta.</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Prioridad del requisito</td>
+<td>Media</td>
+</tr>
+<tr class="even">
+<td>Número de requisito</td>
+<td>RF05</td>
+</tr>
+<tr class="odd">
+<td>Nombre de requisito</td>
+<td>Escalamiento a atención humana</td>
+</tr>
+<tr class="even">
+<td>Tipo</td>
+<td>Funcional</td>
+</tr>
+<tr class="odd">
+<td>Descripción del<br>requerimiento</td>
+<td>El sistema debe derivar consultas complejas o no resueltas al personal de<br>atención ciudadana.</td>
+</tr>
+<tr class="even">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+<tr class="odd">
+<td>Número de requisito</td>
+<td>RF06</td>
+</tr>
+<tr class="even">
+<td>Nombre de requisito</td>
+<td>Gestión contextual de conversación</td>
+</tr>
+<tr class="odd">
+<td>Tipo</td>
+<td>Funcional</td>
+</tr>
+<tr class="even">
+<td>Descripción del<br>requerimiento</td>
+<td>El sistema debe mantener el contexto conversacional durante la sesión<br>activa del usuario.</td>
+</tr>
+<tr class="odd">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+<tr class="even">
+<td>Número de requisito</td>
+<td>RF07</td>
+</tr>
+<tr class="odd">
+<td>Nombre de requisito</td>
+<td>Sugerencia de trámites relacionados</td>
+</tr>
+<tr class="even">
+<td>Tipo</td>
+<td>Funcional</td>
+</tr>
+<tr class="odd">
+<td>Descripción del<br>requerimiento</td>
+<td>El sistema debe sugerir trámites relacionados según la consulta realizada<br>por el ciudadano.</td>
+</tr>
+<tr class="even">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+<tr class="odd">
+<td>Número de requisito</td>
+<td>RF08</td>
+</tr>
+<tr class="even">
+<td>Nombre de requisito</td>
+<td>Restricción al dominio municipal</td>
+</tr>
+</tbody>
+</table>
+<!-- ===== PAGE 5 of 22 ===== -->
+</section>
+<section id="page-5" class="level2">
+<h2 class="anchored" data-anchor-id="page-5">Page 5</h2>
+<p>⚠ [[fig:p5:1]] — image(s) on this page without a caption; render page 5 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tipo</th>
+<th>Funcional</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Descripción del<br>requerimiento</td>
+<td>El sistema debe responder únicamente consultas relacionadas con trámites<br>y servicios municipales.</td>
+</tr>
+<tr class="even">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+<tr class="odd">
+<td>Número de requisito</td>
+<td>RF09</td>
+</tr>
+<tr class="even">
+<td>Nombre de requisito</td>
+<td>Actualización de base de conocimiento</td>
+</tr>
+<tr class="odd">
+<td>Tipo</td>
+<td>Funcional</td>
+</tr>
+<tr class="even">
+<td>Descripción del<br>requerimiento</td>
+<td>El administrador debe poder actualizar la información oficial de los<br>trámites municipales.</td>
+</tr>
+<tr class="odd">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Número de requisito</th>
+<th>RF10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nombre de requisito</td>
+<td>Manejo de fallos NLP</td>
+</tr>
+<tr class="even">
+<td>Tipo</td>
+<td>Funcional</td>
+</tr>
+<tr class="odd">
+<td>Descripción del<br>requerimiento</td>
+<td>El sistema debe entregar respuestas genéricas controladas cuando el<br>servicio NLP falle.</td>
+</tr>
+<tr class="even">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+</tbody>
+</table>
+<section id="requisitos-no-funcionales" class="level4">
+<h4 class="anchored" data-anchor-id="requisitos-no-funcionales"><strong>Requisitos No Funcionales</strong></h4>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Número de requisito</th>
+<th>RNF01</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nombre de requisito</td>
+<td>Tiempo de respuesta</td>
+</tr>
+<tr class="even">
+<td>Tipo</td>
+<td>No Funcional</td>
+</tr>
+<tr class="odd">
+<td>Descripción del<br>requerimiento</td>
+<td>El sistema debe responder las consultas en un tiempo menor a 3<br>segundos.</td>
+</tr>
+</tbody>
+</table>
+<!-- ===== PAGE 6 of 22 ===== -->
+</section>
+</section>
+<section id="page-6" class="level2">
+<h2 class="anchored" data-anchor-id="page-6">Page 6</h2>
+<p>⚠ [[fig:p6:1]] — image(s) on this page without a caption; render page 6 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<p>Prioridad del requisito Alta</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Número de requisito</th>
+<th>RNF02</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nombre de requisito</td>
+<td>Disponibilidad del sistema</td>
+</tr>
+<tr class="even">
+<td>Tipo</td>
+<td>No Funcional</td>
+</tr>
+<tr class="odd">
+<td>Descripción del<br>requerimiento</td>
+<td>El sistema debe encontrarse disponible las 24 horas del día.</td>
+</tr>
+<tr class="even">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+<tr class="odd">
+<td>Número de requisito</td>
+<td>RNF03</td>
+</tr>
+<tr class="even">
+<td>Nombre de requisito</td>
+<td>Seguridad de la información</td>
+</tr>
+<tr class="odd">
+<td>Tipo</td>
+<td>No Funcional</td>
+</tr>
+<tr class="even">
+<td>Descripción del<br>requerimiento</td>
+<td>El sistema debe proteger los datos personales proporcionados por los<br>usuarios conforme a la LOPDP.</td>
+</tr>
+<tr class="odd">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+<tr class="even">
+<td>Número de requisito</td>
+<td>RNF04</td>
+</tr>
+<tr class="odd">
+<td>Nombre de requisito</td>
+<td>Usabilidad del sistema</td>
+</tr>
+<tr class="even">
+<td>Tipo</td>
+<td>No Funcional</td>
+</tr>
+<tr class="odd">
+<td>Descripción del<br>requerimiento</td>
+<td>La interfaz del sistema debe ser intuitiva, sencilla y fácil de utilizar para<br>cualquier ciudadano.</td>
+</tr>
+<tr class="even">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+<tr class="odd">
+<td>Número de requisito</td>
+<td>RNF05</td>
+</tr>
+<tr class="even">
+<td>Nombre de requisito</td>
+<td>Precisión de respuestas</td>
+</tr>
+<tr class="odd">
+<td>Tipo</td>
+<td>No Funcional</td>
+</tr>
+</tbody>
+</table>
+<!-- ===== PAGE 7 of 22 ===== -->
+</section>
+<section id="page-7" class="level2">
+<h2 class="anchored" data-anchor-id="page-7">Page 7</h2>
+<p>⚠ [[fig:p7:1]] — image(s) on this page without a caption; render page 7 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Descripción del<br>requerimiento</th>
+<th>El sistema debe minimizar respuestas inventadas y priorizar información<br>oficial municipal.</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+<tr class="even">
+<td>Número de requisito</td>
+<td>RNF06</td>
+</tr>
+<tr class="odd">
+<td>Nombre de requisito</td>
+<td>Mantenibilidad</td>
+</tr>
+<tr class="even">
+<td>Tipo</td>
+<td>No Funcional</td>
+</tr>
+<tr class="odd">
+<td>Descripción del<br>requerimiento</td>
+<td>El sistema debe facilitar futuras modificaciones y mantenimiento<br>mediante arquitectura modular.</td>
+</tr>
+<tr class="even">
+<td>Prioridad del requisito</td>
+<td>Alta</td>
+</tr>
+</tbody>
+</table>
+<section id="modelo-conceptualdominio-diagrama-de-clases-inicial" class="level4">
+<h4 class="anchored" data-anchor-id="modelo-conceptualdominio-diagrama-de-clases-inicial"><strong>5.1.3 Modelo conceptual/dominio (Diagrama de clases) Inicial</strong></h4>
+<p>El modelo conceptual del dominio captura las entidades clave que participan en las reglas del negocio del asistente virtual. Las clases identificadas son: Ciudadano, Consulta, Trámite, Requisito, BaseDeConocimiento, Asistente y FuncionarioMunicipal.</p>
+<!-- ===== PAGE 8 of 22 ===== -->
+</section>
+</section>
+<section id="page-8" class="level2">
+<h2 class="anchored" data-anchor-id="page-8">Page 8</h2>
+<p>⚠ [[fig:p8:1]] — image(s) on this page without a caption; render page 8 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<p><em>Figura 1. Diagrama de clases Asistente Virtual Inicial</em></p>
+<section id="registro-de-prompts" class="level3">
+<h3 class="anchored" data-anchor-id="registro-de-prompts"><strong>5.2 Registro de prompts</strong></h3>
+<section id="prompt-1-diagrama-de-casos-de-uso" class="level4">
+<h4 class="anchored" data-anchor-id="prompt-1-diagrama-de-casos-de-uso"><strong>Prompt 1: Diagrama De Casos De Uso</strong></h4>
+</section>
+<section id="rol-quién-soy" class="level4">
+<h4 class="anchored" data-anchor-id="rol-quién-soy"><strong>1. Rol (¿Quién soy?)</strong></h4>
+<p>Actúa como un Arquitecto de Software Senior especializado en Ingeniería de Requisitos, UML 2.5 y modelado de sistemas de información para instituciones públicas.</p>
+<p>Tienes más de 15 años de experiencia diseñando sistemas gubernamentales y elaborando diagramas UML alineados con estándares IEEE, OMG y buenas prácticas de Ingeniería de Software.</p>
+</section>
+<section id="contexto-dónde-estamos" class="level4">
+<h4 class="anchored" data-anchor-id="contexto-dónde-estamos"><strong>2. Contexto (¿Dónde estamos?)</strong></h4>
+</section>
+<section id="estamos-desarrollando-el-proyecto" class="level4">
+<h4 class="anchored" data-anchor-id="estamos-desarrollando-el-proyecto"><strong>Estamos desarrollando el proyecto:</strong></h4>
+<p>“Arquitectura de un Asistente Virtual Basado en NLP para la Consulta Automatizada de Requisitos de Trámites Municipales”.</p>
+<p>El sistema será utilizado por ciudadanos del GAD Municipal de Loja para consultar requisitos oficiales de trámites municipales mediante lenguaje natural.</p>
+</section>
+<section id="el-sistema-incorpora" class="level4">
+<h4 class="anchored" data-anchor-id="el-sistema-incorpora"><strong>El sistema incorpora:</strong></h4>
+<ul>
+<li><p>Interfaz Web</p></li>
+<li><p>Procesamiento de Lenguaje Natural (NLP)</p></li>
+<li><p>Base de Conocimiento Oficial</p></li>
+<li><p>Módulo de Escalamiento a Atención Humana</p></li>
+<li><p>Panel Administrativo</p></li>
+</ul>
+<!-- ===== PAGE 9 of 22 ===== -->
+</section>
+</section>
+</section>
+<section id="page-9" class="level2">
+<h2 class="anchored" data-anchor-id="page-9">Page 9</h2>
+<p>⚠ [[fig:p9:1]] — image(s) on this page without a caption; render page 9 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<section id="actores-identificados" class="level4">
+<h4 class="anchored" data-anchor-id="actores-identificados"><strong>Actores identificados:</strong></h4>
+<ul>
+<li><p>Ciudadano</p></li>
+<li><p>Administrador GAD</p></li>
+<li><p>Funcionario Municipal</p></li>
+</ul>
+</section>
+<section id="requisitos-funcionales" class="level4">
+<h4 class="anchored" data-anchor-id="requisitos-funcionales"><strong>Requisitos funcionales:</strong></h4>
+<p>RF01 Consulta de trámites municipales</p>
+<p>RF02 Visualización de requisitos oficiales</p>
+<p>RF03 Identificación automática del trámite</p>
+<p>RF04 Solicitud de aclaraciones</p>
+<p>RF05 Escalamiento a atención humana</p>
+<p>RF06 Consulta de costos y horarios</p>
+<p>RF07 Gestión contextual de conversación</p>
+<p>RF08 Sugerencia de trámites relacionados</p>
+<p>RF09 Restricción al dominio municipal</p>
+<p>RF10 Actualización de base de conocimiento</p>
+<p>RF11 Manejo de fallos NLP</p>
+</section>
+<section id="tarea-exacta-qué-necesito" class="level4">
+<h4 class="anchored" data-anchor-id="tarea-exacta-qué-necesito"><strong>3. Tarea exacta (¿Qué necesito?)</strong></h4>
+<p>Genera un Diagrama de Casos de Uso UML completo para el sistema.</p>
+</section>
+<section id="debes" class="level4">
+<h4 class="anchored" data-anchor-id="debes"><strong>Debes:</strong></h4>
+<ul>
+<li><p>Identificar todos los actores.</p></li>
+<li><p>Identificar todos los casos de uso.</p></li>
+<li><p>Determinar relaciones &lt;<include>&gt;.</include></p></li>
+<li><p>Determinar relaciones &lt;<extend>&gt;.</extend></p></li>
+<li><p>Modelar correctamente las interacciones.</p></li>
+<li><p>Reflejar todos los requisitos funcionales.</p></li>
+<li><p>Mantener coherencia con el dominio municipal.</p></li>
+</ul>
+</section>
+<section id="restricciones-o-reglas" class="level4">
+<h4 class="anchored" data-anchor-id="restricciones-o-reglas"><strong>4. Restricciones o Reglas</strong></h4>
+<ul>
+<li><p>Utilizar UML 2.5.</p></li>
+<li><p>No inventar actores externos no mencionados.</p></li>
+<li><p>No agregar funcionalidades ajenas al proyecto.</p></li>
+<li><p>Utilizar nombres en español.</p></li>
+<li><p>Los casos de uso deben representar funcionalidades reales del sistema.</p></li>
+<li><p>Las relaciones include deben representar funcionalidades obligatorias.</p></li>
+<li><p>Las relaciones extend deben representar comportamientos opcionales o alternativos.</p></li>
+</ul>
+<p><strong>5. Formato de salida (¿Cómo lo quiero?)</strong></p>
+<p>Genera exclusivamente código PlantUML.</p>
+<p>No expliques el resultado.</p>
+<p>No agregues texto adicional.</p>
+<p>El resultado debe comenzar con:</p>
+<p><span class="citation" data-cites="startuml">@startuml</span></p>
+<p>y terminar con:</p>
+<p><span class="citation" data-cites="enduml">@enduml</span></p>
+</section>
+<section id="prompt-2-diagrama-de-secuencia-cu-01-consultar-trámite-municipal" class="level4">
+<h4 class="anchored" data-anchor-id="prompt-2-diagrama-de-secuencia-cu-01-consultar-trámite-municipal"><strong>Prompt 2: Diagrama De Secuencia Cu-01 (Consultar Trámite Municipal)</strong></h4>
+</section>
+<section id="rol-quién-soy-1" class="level4">
+<h4 class="anchored" data-anchor-id="rol-quién-soy-1"><strong>1. Rol (¿Quién soy?)</strong></h4>
+<p>Actúa como un Arquitecto de Software Senior experto en UML, sistemas conversacionales, NLP y modelado dinámico de procesos.</p>
+<!-- ===== PAGE 10 of 22 ===== -->
+</section>
+</section>
+<section id="page-10" class="level2">
+<h2 class="anchored" data-anchor-id="page-10">Page 10</h2>
+<p>⚠ [[fig:p10:1]] — image(s) on this page without a caption; render page 10 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<section id="contexto-dónde-estamos-1" class="level4">
+<h4 class="anchored" data-anchor-id="contexto-dónde-estamos-1"><strong>2. Contexto (¿Dónde estamos?)</strong></h4>
+<p>Estamos desarrollando un asistente virtual municipal basado en NLP.</p>
+</section>
+<section id="caso-de-uso" class="level4">
+<h4 class="anchored" data-anchor-id="caso-de-uso"><strong>Caso de uso:</strong></h4>
+<p>CU-01 Consultar Trámite Municipal.</p>
+</section>
+<section id="flujo-principal" class="level4">
+<h4 class="anchored" data-anchor-id="flujo-principal"><strong>Flujo principal:</strong></h4>
+<ol type="1">
+<li><p>El ciudadano ingresa una consulta.</p></li>
+<li><p>El sistema interpreta el lenguaje natural.</p></li>
+<li><p>El sistema identifica el trámite.</p></li>
+<li><p>El sistema consulta la base de conocimiento.</p></li>
+<li><p>El sistema recupera requisitos oficiales.</p></li>
+<li><p>El sistema muestra requisitos, costos y tiempos.</p></li>
+</ol>
+</section>
+<section id="flujos-alternativos" class="level4">
+<h4 class="anchored" data-anchor-id="flujos-alternativos"><strong>Flujos alternativos:</strong></h4>
+<ul>
+<li><p>Solicitar aclaraciones.</p></li>
+<li><p>Trámite inexistente.</p></li>
+<li><p>Fallo del servicio NLP.</p></li>
+</ul>
+</section>
+<section id="participantes-principales" class="level4">
+<h4 class="anchored" data-anchor-id="participantes-principales"><strong>Participantes principales:</strong></h4>
+<ul>
+<li><p>Ciudadano</p></li>
+<li><p>InterfazWeb</p></li>
+<li><p>AsistenteVirtual</p></li>
+<li><p>ProcesadorNLP</p></li>
+<li><p>GestorConocimiento</p></li>
+<li><p>BaseConocimiento</p></li>
+</ul>
+</section>
+<section id="tarea-exacta-qué-necesito-1" class="level4">
+<h4 class="anchored" data-anchor-id="tarea-exacta-qué-necesito-1"><strong>3. Tarea exacta (¿Qué necesito?)</strong></h4>
+<p>Genera un Diagrama de Secuencia UML detallado para el caso de uso CU-01.</p>
+</section>
+<section id="debes-modelar" class="level4">
+<h4 class="anchored" data-anchor-id="debes-modelar"><strong>Debes modelar:</strong></h4>
+<ul>
+<li><p>Actor.</p></li>
+<li><p>Objetos de frontera.</p></li>
+<li><p>Objetos de control.</p></li>
+<li><p>Objetos de entidad.</p></li>
+<li><p>Mensajes síncronos.</p></li>
+<li><p>Respuestas.</p></li>
+<li><p>Flujos alternativos.</p></li>
+</ul>
+</section>
+<section id="restricciones-o-reglas-1" class="level4">
+<h4 class="anchored" data-anchor-id="restricciones-o-reglas-1"><strong>4. Restricciones o Reglas</strong></h4>
+<ul>
+<li><p>Utilizar UML 2.5.</p></li>
+<li><p>Mostrar claramente el procesamiento NLP.</p></li>
+<li><p>Mostrar la interacción con la base de conocimiento.</p></li>
+<li><p>Modelar solicitud de aclaraciones.</p></li>
+<li><p>Modelar manejo de errores NLP.</p></li>
+<li><p>Utilizar fragmentos ALT y ELSE.</p></li>
+<li><p>Mantener coherencia con RF01, RF02, RF03, RF04, RF06 y RF11.</p></li>
+</ul>
+</section>
+<section id="formato-de-salida-cómo-lo-quiero" class="level4">
+<h4 class="anchored" data-anchor-id="formato-de-salida-cómo-lo-quiero"><strong>5. Formato de salida (¿Cómo lo quiero?)</strong></h4>
+<p>Generar únicamente código PlantUML. No incluir explicaciones. Utilizar fragmentos: alt, else, end.</p>
+<p><strong>Prompt 3: Diagrama De Secuencia Cu-02 (Escalar A Atención Humana) 1. Rol (¿Quién soy?)</strong></p>
+<!-- ===== PAGE 11 of 22 ===== -->
+</section>
+</section>
+<section id="page-11" class="level2">
+<h2 class="anchored" data-anchor-id="page-11">Page 11</h2>
+<p>⚠ [[fig:p11:1]] — image(s) on this page without a caption; render page 11 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<p>Actúa como un Arquitecto de Software Senior experto en sistemas de atención ciudadana y UML.</p>
+<section id="contexto-dónde-estamos-2" class="level4">
+<h4 class="anchored" data-anchor-id="contexto-dónde-estamos-2"><strong>2. Contexto (¿Dónde estamos?)</strong></h4>
+<p>Estamos desarrollando un asistente virtual municipal.</p>
+<p>Cuando el sistema no puede resolver una consulta o detecta un caso complejo debe escalarla a un funcionario municipal.</p>
+</section>
+<section id="participantes" class="level4">
+<h4 class="anchored" data-anchor-id="participantes"><strong>Participantes:</strong></h4>
+<ul>
+<li><p>Ciudadano</p></li>
+<li><p>InterfazWeb</p></li>
+<li><p>AsistenteVirtual</p></li>
+<li><p>GestorEscalamiento</p></li>
+<li><p>ServicioNotificaciones</p></li>
+<li><p>FuncionarioMunicipal</p></li>
+</ul>
+</section>
+<section id="tarea-exacta-qué-necesito-2" class="level4">
+<h4 class="anchored" data-anchor-id="tarea-exacta-qué-necesito-2"><strong>3. Tarea exacta (¿Qué necesito?)</strong></h4>
+<p>Genera un Diagrama de Secuencia UML detallado para el caso de uso:</p>
+<p>CU-02 Escalar a Atención Humana.</p>
+</section>
+<section id="debes-modelar-1" class="level4">
+<h4 class="anchored" data-anchor-id="debes-modelar-1"><strong>Debes modelar:</strong></h4>
+<ul>
+<li><p>Detección del problema.</p></li>
+<li><p>Solicitud de derivación.</p></li>
+<li><p>Aceptación del ciudadano.</p></li>
+<li><p>Registro de la consulta.</p></li>
+<li><p>Notificación al funcionario.</p></li>
+<li><p>Atención humana.</p></li>
+<li><p>Entrega de respuesta.</p></li>
+</ul>
+</section>
+<section id="restricciones-o-reglas-2" class="level4">
+<h4 class="anchored" data-anchor-id="restricciones-o-reglas-2"><strong>4. Restricciones o Reglas</strong></h4>
+<p>Representar dos escenarios:</p>
+</section>
+<section id="escenario-1" class="level4">
+<h4 class="anchored" data-anchor-id="escenario-1"><strong>Escenario 1:</strong></h4>
+<p>Funcionario disponible.</p>
+</section>
+<section id="escenario-2" class="level4">
+<h4 class="anchored" data-anchor-id="escenario-2"><strong>Escenario 2:</strong></h4>
+<p>Funcionario no disponible.</p>
+<p>Utilizar fragmentos ALT.</p>
+<p>No omitir el servicio de notificaciones.</p>
+<p>Mantener coherencia con RF05.</p>
+</section>
+<section id="formato-de-salida-cómo-lo-quiero-1" class="level4">
+<h4 class="anchored" data-anchor-id="formato-de-salida-cómo-lo-quiero-1"><strong>5. Formato de salida (¿Cómo lo quiero?)</strong></h4>
+<p>Generar únicamente código PlantUML.</p>
+<p>No incluir explicaciones.</p>
+</section>
+<section id="prompt-4-diagrama-de-estados" class="level4">
+<h4 class="anchored" data-anchor-id="prompt-4-diagrama-de-estados"><strong>Prompt 4: Diagrama De Estados</strong></h4>
+</section>
+<section id="rol-quién-soy-2" class="level4">
+<h4 class="anchored" data-anchor-id="rol-quién-soy-2"><strong>1. Rol (¿Quién soy?)</strong></h4>
+<p>Actúa como un experto en UML State Machines y sistemas conversacionales inteligentes.</p>
+</section>
+<section id="contexto-dónde-estamos-3" class="level4">
+<h4 class="anchored" data-anchor-id="contexto-dónde-estamos-3"><strong>2. Contexto (¿Dónde estamos?)</strong></h4>
+<p>La entidad con comportamiento más complejo es Consulta.</p>
+</section>
+<section id="una-consulta-puede" class="level4">
+<h4 class="anchored" data-anchor-id="una-consulta-puede"><strong>Una consulta puede:</strong></h4>
+<ul>
+<li><p>Ser creada.</p></li>
+<li><p>Ser recibida.</p></li>
+<li><p>Ser analizada.</p></li>
+<li><p>Requerir aclaraciones.</p></li>
+<li><p>Consultar información oficial.</p></li>
+</ul>
+<!-- ===== PAGE 12 of 22 ===== -->
+</section>
+</section>
+<section id="page-12" class="level2">
+<h2 class="anchored" data-anchor-id="page-12">Page 12</h2>
+<p>⚠ [[fig:p12:1]] — image(s) on this page without a caption; render page 12 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<ul>
+<li><p>Ser resuelta.</p></li>
+<li><p>Ser escalada a atención humana.</p></li>
+<li><p>Presentar errores NLP.</p></li>
+<li><p>Ser cerrada.</p></li>
+</ul>
+<section id="tarea-exacta-qué-necesito-3" class="level4">
+<h4 class="anchored" data-anchor-id="tarea-exacta-qué-necesito-3"><strong>3. Tarea exacta (¿Qué necesito?)</strong></h4>
+<p>Genera un Diagrama de Estados UML para la clase Consulta.</p>
+<p>Modela completamente el ciclo de vida de una consulta ciudadana.</p>
+</section>
+<section id="restricciones-o-reglas-3" class="level4">
+<h4 class="anchored" data-anchor-id="restricciones-o-reglas-3"><strong>4. Restricciones o Reglas</strong></h4>
+<p>Incluir como mínimo los estados:</p>
+<ul>
+<li><p>Creada</p></li>
+<li><p>Recibida</p></li>
+<li><p>Analizando</p></li>
+<li><p>RequiereAclaracion</p></li>
+<li><p>ConsultandoBaseConocimiento</p></li>
+<li><p>Resuelta</p></li>
+<li><p>EscaladaAHumana</p></li>
+<li><p>EnEsperaRespuestaHumana</p></li>
+<li><p>ErrorNLP</p></li>
+<li><p>Cerrada</p></li>
+</ul>
+</section>
+<section id="incluir" class="level4">
+<h4 class="anchored" data-anchor-id="incluir"><strong>Incluir:</strong></h4>
+<ul>
+<li><p>Estado inicial.</p></li>
+<li><p>Estado final.</p></li>
+<li><p>Eventos de transición.</p></li>
+<li><p>Condiciones relevantes.</p></li>
+</ul>
+<p>Mantener coherencia con RF01 a RF11.</p>
+</section>
+<section id="formato-de-salida-cómo-lo-quiero-2" class="level4">
+<h4 class="anchored" data-anchor-id="formato-de-salida-cómo-lo-quiero-2"><strong>5. Formato de salida (¿Cómo lo quiero?)</strong></h4>
+<p>Generar únicamente código PlantUML.</p>
+<p>No incluir explicaciones.</p>
+</section>
+<section id="prompt-5-diagrama-de-clases-enriquecido" class="level4">
+<h4 class="anchored" data-anchor-id="prompt-5-diagrama-de-clases-enriquecido"><strong>Prompt 5: Diagrama De Clases Enriquecido</strong></h4>
+</section>
+<section id="rol-quién-soy-3" class="level4">
+<h4 class="anchored" data-anchor-id="rol-quién-soy-3"><strong>1. Rol (¿Quién soy?)</strong></h4>
+<p>Actúa como un Arquitecto de Software Senior especializado en análisis orientado a objetos, UML y diseño de dominio.</p>
+</section>
+<section id="contexto-dónde-estamos-4" class="level4">
+<h4 class="anchored" data-anchor-id="contexto-dónde-estamos-4"><strong>2. Contexto (¿Dónde estamos?)</strong></h4>
+</section>
+<section id="proyecto" class="level4">
+<h4 class="anchored" data-anchor-id="proyecto"><strong>Proyecto:</strong></h4>
+<p>Asistente Virtual Basado en NLP para la Consulta Automatizada de Requisitos de Trámites Municipales.</p>
+</section>
+<section id="modelo-conceptual-inicial" class="level4">
+<h4 class="anchored" data-anchor-id="modelo-conceptual-inicial"><strong>Modelo conceptual inicial:</strong></h4>
+<ul>
+<li><p>Ciudadano</p></li>
+<li><p>Consulta</p></li>
+<li><p>Trámite</p></li>
+<li><p>Requisito</p></li>
+<li><p>BaseDeConocimiento</p></li>
+<li><p>Asistente</p></li>
+<li><p>FuncionarioMunicipal</p></li>
+</ul>
+</section>
+<section id="el-sistema-debe-soportar" class="level4">
+<h4 class="anchored" data-anchor-id="el-sistema-debe-soportar"><strong>El sistema debe soportar:</strong></h4>
+<ul>
+<li>Gestión conversacional.</li>
+</ul>
+<!-- ===== PAGE 13 of 22 ===== -->
+</section>
+</section>
+<section id="page-13" class="level2">
+<h2 class="anchored" data-anchor-id="page-13">Page 13</h2>
+<p>⚠ [[fig:p13:1]] — image(s) on this page without a caption; render page 13 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<ul>
+<li><p>Consulta de trámites.</p></li>
+<li><p>Escalamiento humano.</p></li>
+<li><p>Administración de conocimiento.</p></li>
+<li><p>Sugerencias de trámites.</p></li>
+<li><p>Gestión contextual de sesiones.</p></li>
+</ul>
+<section id="tarea-exacta-qué-necesito-4" class="level4">
+<h4 class="anchored" data-anchor-id="tarea-exacta-qué-necesito-4"><strong>3. Tarea exacta (¿Qué necesito?)</strong></h4>
+<p>Genera un Diagrama de Clases UML enriquecido.</p>
+</section>
+<section id="debes-incorporar" class="level4">
+<h4 class="anchored" data-anchor-id="debes-incorporar"><strong>Debes incorporar:</strong></h4>
+<ul>
+<li><p>Atributos.</p></li>
+<li><p>Métodos.</p></li>
+<li><p>Multiplicidades.</p></li>
+<li><p>Asociaciones.</p></li>
+<li><p>Agregaciones.</p></li>
+<li><p>Composiciones.</p></li>
+<li><p>Dependencias.</p></li>
+</ul>
+<p>Añadir clases auxiliares cuando sea necesario para representar correctamente el dominio.</p>
+</section>
+<section id="restricciones-o-reglas-4" class="level4">
+<h4 class="anchored" data-anchor-id="restricciones-o-reglas-4"><strong>4. Restricciones o Reglas</strong></h4>
+<ul>
+<li><p>Mantener consistencia con RF01-RF11.</p></li>
+<li><p>Utilizar nombres en español.</p></li>
+<li><p>Aplicar principios orientados a objetos.</p></li>
+<li><p>No crear clases innecesarias.</p></li>
+<li><p>Mostrar claramente las relaciones entre entidades.</p></li>
+<li><p>Incluir multiplicidades.</p></li>
+</ul>
+</section>
+<section id="formato-de-salida-cómo-lo-quiero-3" class="level4">
+<h4 class="anchored" data-anchor-id="formato-de-salida-cómo-lo-quiero-3"><strong>5. Formato de salida (¿Cómo lo quiero?)</strong></h4>
+<p>Generar exclusivamente código PlantUML.</p>
+<p>Cada clase debe incluir:</p>
+<ul>
+<li><p>atributos</p></li>
+<li><p>métodos</p></li>
+</ul>
+<p>No incluir explicaciones.</p>
+</section>
+<section id="prompt-6-diagrama-de-clases-enriquecido" class="level4">
+<h4 class="anchored" data-anchor-id="prompt-6-diagrama-de-clases-enriquecido"><strong>Prompt 6: Diagrama De Clases Enriquecido</strong></h4>
+</section>
+<section id="rol-quién-soy-4" class="level4">
+<h4 class="anchored" data-anchor-id="rol-quién-soy-4"><strong>1. Rol (¿Quién soy?)</strong></h4>
+<p>Actúa como un Arquitecto de Soluciones Cloud especializado en UML Deployment Diagrams, arquitecturas web modernas y sistemas basados en NLP.</p>
+</section>
+<section id="contexto-dónde-estamos-5" class="level4">
+<h4 class="anchored" data-anchor-id="contexto-dónde-estamos-5"><strong>2. Contexto (¿Dónde estamos?)</strong></h4>
+</section>
+<section id="proyecto-1" class="level4">
+<h4 class="anchored" data-anchor-id="proyecto-1"><strong>Proyecto:</strong></h4>
+<p>Asistente Virtual Basado en NLP para la Consulta Automatizada de Requisitos de Trámites Municipales.</p>
+</section>
+<section id="arquitectura-prevista" class="level4">
+<h4 class="anchored" data-anchor-id="arquitectura-prevista"><strong>Arquitectura prevista:</strong></h4>
+<p><strong>Cliente:</strong></p>
+<ul>
+<li>Navegador Web</li>
+</ul>
+<p><strong>Backend:</strong></p>
+<ul>
+<li><p>API REST</p></li>
+<li><p>Motor NLP</p></li>
+<li><p>Gestor de Conocimiento</p></li>
+<li><p>Gestor de Escalamiento</p></li>
+</ul>
+<!-- ===== PAGE 14 of 22 ===== -->
+</section>
+</section>
+<section id="page-14" class="level2">
+<h2 class="anchored" data-anchor-id="page-14">Page 14</h2>
+<p>⚠ [[fig:p14:1]] — image(s) on this page without a caption; render page 14 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<section id="persistencia" class="level4">
+<h4 class="anchored" data-anchor-id="persistencia"><strong>Persistencia:</strong></h4>
+<ul>
+<li>PostgreSQL</li>
+</ul>
+</section>
+<section id="administración" class="level4">
+<h4 class="anchored" data-anchor-id="administración"><strong>Administración:</strong></h4>
+<ul>
+<li>Panel Administrativo</li>
+</ul>
+</section>
+<section id="comunicación" class="level4">
+<h4 class="anchored" data-anchor-id="comunicación"><strong>Comunicación:</strong></h4>
+<ul>
+<li>HTTPS</li>
+</ul>
+</section>
+<section id="requisitos-no-funcionales-1" class="level4">
+<h4 class="anchored" data-anchor-id="requisitos-no-funcionales-1"><strong>Requisitos no funcionales:</strong></h4>
+<p>RNF01 Rendimiento RNF02 Disponibilidad RNF03 Seguridad RNF04 Usabilidad RNF05 Precisión RNF06 Mantenibilidad</p>
+</section>
+<section id="tarea-exacta-qué-necesito-5" class="level4">
+<h4 class="anchored" data-anchor-id="tarea-exacta-qué-necesito-5"><strong>3. Tarea exacta (¿Qué necesito?)</strong></h4>
+<p>Genera un Diagrama de Despliegue UML profesional.</p>
+</section>
+<section id="debes-representar" class="level4">
+<h4 class="anchored" data-anchor-id="debes-representar"><strong>Debes representar:</strong></h4>
+<ul>
+<li><p>Nodos físicos.</p></li>
+<li><p>Nodos lógicos.</p></li>
+<li><p>Componentes desplegados.</p></li>
+<li><p>Protocolos de comunicación.</p></li>
+<li><p>Dependencias entre componentes.</p></li>
+</ul>
+</section>
+<section id="restricciones-o-reglas-5" class="level4">
+<h4 class="anchored" data-anchor-id="restricciones-o-reglas-5"><strong>4. Restricciones o Reglas</strong></h4>
+<ul>
+<li><p>Utilizar UML 2.5.</p></li>
+<li><p>Reflejar una arquitectura realista para un MVP municipal.</p></li>
+<li><p>Mantener separación de responsabilidades.</p></li>
+<li><p>Mostrar HTTPS.</p></li>
+<li><p>Mostrar servidor de aplicación.</p></li>
+<li><p>Mostrar servidor de base de datos.</p></li>
+<li><p>Mostrar servidor administrativo.</p></li>
+<li><p>Considerar disponibilidad, seguridad y mantenibilidad.</p></li>
+</ul>
+</section>
+<section id="formato-de-salida-cómo-lo-quiero-4" class="level4">
+<h4 class="anchored" data-anchor-id="formato-de-salida-cómo-lo-quiero-4"><strong>5. Formato de salida (¿Cómo lo quiero?)</strong></h4>
+<p>Generar únicamente código PlantUML.</p>
+</section>
+<section id="utilizar" class="level4">
+<h4 class="anchored" data-anchor-id="utilizar"><strong>Utilizar:</strong></h4>
+<p>node</p>
+<p>database artifact</p>
+<p>component según corresponda. No incluir explicaciones.</p>
+</section>
+<section id="diagramas-generados-por-ia" class="level3">
+<h3 class="anchored" data-anchor-id="diagramas-generados-por-ia"><strong>5.3 Diagramas generados por IA</strong></h3>
+<p><strong>Diagrama de casos de uso</strong></p>
+<!-- ===== PAGE 15 of 22 ===== -->
+</section>
+</section>
+<section id="page-15" class="level2">
+<h2 class="anchored" data-anchor-id="page-15">Page 15</h2>
+<p>⚠ [[fig:p15:1]] — image(s) on this page without a caption; render page 15 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<p><em>Figura 2. Diagrama de casos de uso - Asistente Virtual</em></p>
+<section id="diagramas-de-secuencia-al-menos-2" class="level4">
+<h4 class="anchored" data-anchor-id="diagramas-de-secuencia-al-menos-2"><strong>Diagramas de secuencia (al menos 2)</strong></h4>
+<p><strong>Diagrama de Secuencia – Consultar Trámite Municipal (CU-01)</strong></p>
+<p><em>Figura 3. Diagrama de Secuencia CU-01 - Asistente Virtual</em></p>
+<!-- ===== PAGE 16 of 22 ===== -->
+</section>
+</section>
+<section id="page-16" class="level2">
+<h2 class="anchored" data-anchor-id="page-16">Page 16</h2>
+<p>⚠ [[fig:p16:1]] — image(s) on this page without a caption; render page 16 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<p><strong>Diagrama de Secuencia – Escalar a Atención Humana (CU-02)</strong></p>
+<p><em>Figura 4. Diagrama de Secuencia CU-02 - Asistente Virtual</em></p>
+<section id="diagrama-de-estados" class="level4">
+<h4 class="anchored" data-anchor-id="diagrama-de-estados"><strong>Diagrama de estados</strong></h4>
+<p><em>Figura 5. Diagrama de estados - Asistente Virtual</em></p>
+<!-- ===== PAGE 17 of 22 ===== -->
+</section>
+</section>
+<section id="page-17" class="level2">
+<h2 class="anchored" data-anchor-id="page-17">Page 17</h2>
+<p>⚠ [[fig:p17:1]] — image(s) on this page without a caption; render page 17 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<section id="diagrama-de-clases-enriquecido" class="level4">
+<h4 class="anchored" data-anchor-id="diagrama-de-clases-enriquecido"><strong>Diagrama de clases (enriquecido)</strong></h4>
+<p><em>Figura 6. Diagrama de clases Asistente Virtual enriquecido</em></p>
+<!-- ===== PAGE 18 of 22 ===== -->
+</section>
+</section>
+<section id="page-18" class="level2">
+<h2 class="anchored" data-anchor-id="page-18">Page 18</h2>
+<p>⚠ [[fig:p18:1]] — image(s) on this page without a caption; render page 18 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<p><strong>Diagrama de despliegue</strong></p>
+<p><em>Figura 7. Diagrama de Despliegue - Asistente Virtual</em></p>
+<section id="tabla-comparativa-y-análisis-de-discrepancias" class="level3">
+<h3 class="anchored" data-anchor-id="tabla-comparativa-y-análisis-de-discrepancias"><strong>5.4 Tabla comparativa y análisis de discrepancias</strong></h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Diagrama</strong></th>
+<th><strong>Elem</strong><br><strong>corr</strong></th>
+<th><strong>entos</strong><br><strong>ectos</strong></th>
+<th><strong>Errores u</strong><br><strong>omisiones</strong></th>
+<th><strong>Posibles causas</strong></th>
+<th><strong>Corrección</strong><br><strong>propuesta</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Diagrama</strong><br><strong>de Casos</strong><br><strong>de uso</strong></td>
+<td>La<br>IA<br>correctam<br>actores<br> <br>Ciudadan<br>Administr<br>y<br>F<br>Municipal<br>también<br>los casos<br>consultar<br>solicitar<br>humana,<br>base<br>conocimie<br>gestionar<br>escaladas.<br>coherente<br>dominio<br>casos<br>descritos<br>document</td>
+<td>identificó<br>ente<br>los<br>principales<br>o,<br>ador GAD<br>uncionario<br>,<br>y<br>incorporó<br>críticos de<br>trámite,<br>atención<br>gestionar<br>de<br>nto<br>y<br>consultas<br>Esto es<br> <br>con<br>el<br>y con los<br>de<br>uso<br>en<br>el<br>o base.</td>
+<td>Se omitieron o no<br>quedaron claramente<br>visibles<br>algunos<br>casos<br>de<br>uso<br>presentes<br>en<br>la<br>versión inicial, como<br>Descargar<br>documentos<br>de<br>trámites y la relación<br>explícita entre varios<br>casos de uso y sus<br>subfunciones.<br>Además,<br>el<br>diagrama<br>de<br>IA<br>simplifica<br>la<br>estructura y no deja<br>tan<br>evidente<br>la<br>trazabilidad<br>completa con todos<br>los<br>requisitos<br>funcionales.</td>
+<td>El<br>prompt<br>priorizó claridad<br>visual<br>y<br>relaciones<br>generales,<br>pero<br>no<br>forzó<br>una<br>cobertura<br>exhaustiva<br>de<br>todos los casos<br>de<br>uso<br>del<br>documento<br>inicial. También<br>pudo influir la<br>tendencia de la<br>IA<br>a<br>resumir<br>dominios<br>complejos.</td>
+<td>Mantener<br>los<br>actores y casos<br>principales,<br>pero<br>añadir Descargar<br>documentos<br>de<br>trámites, reforzar<br>las<br>relaciones<br>&lt;<include>&gt;<br>y<br>&lt;<extend>&gt;,<br>y<br>asegurar que cada<br>requisito<br>funcional tenga al<br>menos<br>una<br>representación en<br>el diagrama.</extend></include></td>
+</tr>
+<tr class="even">
+<td><strong>Secuencia</strong><br><strong>CU-01:</strong><br><strong>Consultar</strong><br><strong>Trámite</strong><br><strong>Municipal</strong></td>
+<td>La<br>IA<br>bien<br>e<br>principal:<br>consulta,<br>interpreta<br>búsqueda<br>conocimie</td>
+<td>representó<br>l<br>flujo<br>ingreso de<br>ción NLP,<br>en base de<br>nto,</td>
+<td>No se modeló de<br>forma explícita la<br>gestión<br>contextual<br>de conversación ni<br>la<br>sugerencia<br>de<br>trámites<br>relacionados,<br>que</td>
+<td>La IA resolvió el<br>caso<br>principal<br>con<br>buena<br>fidelidad,<br>pero<br>interpretó RF07 y<br>RF08<br>como<br>elementos</td>
+<td>Agregar un objeto<br>o<br>entidad<br>de<br>SesiónConversaci<br>onal o Contexto,<br>incluir<br>un<br>fragmento<br>para<br>sugerencias</td>
+</tr>
+</tbody>
+</table>
+<!-- ===== PAGE 19 of 22 ===== -->
+</section>
+</section>
+<section id="page-19" class="level2">
+<h2 class="anchored" data-anchor-id="page-19">Page 19</h2>
+<p>⚠ [[fig:p19:1]] — image(s) on this page without a caption; render page 19 to view.</p>
+<p><strong>FEIRNNR - Carrera de Computación</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>retorno<br>de<br>requisitos/costos/hor<br>arios y manejo de<br>casos<br>alternativos<br>como<br>consulta<br>ambigua,<br>trámite<br>inexistente y fallo<br>NLP. Eso coincide<br>bastante con el flujo<br>funcional<br>descrito<br>para CU-01.</th>
+<th>forman parte de los<br>requisitos<br>funcionales.<br>Tampoco se muestra<br>una validación más<br>formal de sesión o<br>persistencia<br>del<br>contexto<br>conversacional.</th>
+<th>opcionales<br>o<br>implícitos.</th>
+<th>relacionadas<br>y<br>mostrar<br>que<br>el<br>sistema conserva<br>el<br>hilo<br>de<br>la<br>conversación<br>durante la sesión<br>activa.</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Secuencia</strong><br><strong>CU-02:</strong><br><strong>Escalar a</strong><br><strong>Atención</strong><br><strong>Humana</strong></td>
+<td>La<br>IA<br>capturó<br>correctamente<br>la<br>idea central del caso:<br>detección<br>de<br>imposibilidad<br>de<br>respuesta<br>automática,<br>aceptación<br>del<br>ciudadano,<br>notificación<br>al<br>funcionario<br>y<br>respuesta<br>humana.<br>También incluyó el<br>escenario alternativo<br>cuando<br>el<br>funcionario no está<br>disponible.</td>
+<td>No se representa con<br>suficiente detalle la<br>condición<br>de<br>precondición<br>del<br>caso<br>de<br>uso,<br>es<br>decir, los 3 intentos<br>fallidos<br>o<br>caso<br>especial.<br>Tampoco<br>se<br>distingue<br>con<br>claridad el canal de<br>notificación<br>como<br>correo o teléfono,<br>aunque<br>el<br>documento base sí lo<br>menciona.</td>
+<td>La IA priorizó la<br>secuencia<br>operativa y dejó<br>fuera reglas de<br>negocio<br>previas<br>al<br>intercambio.<br>También<br>simplificó<br>la<br>notificación para<br>evitar<br>sobrecargar<br>el<br>diagrama.</td>
+<td>Incluir una nota o<br>guardia previa con<br>la condición de<br>escalamiento,<br>y<br>modelar mejor el<br>ServicioNotificaci<br>ones con el canal<br>de<br>correo<br>o<br>teléfono.<br>Si<br>no<br>hay<br>funcionario<br>disponible,<br>dejar<br>explícita la agenda<br>o<br>registro<br>de<br>respuesta<br>posterior.</td>
+</tr>
+<tr class="even">
+<td><strong>Diagrama</strong><br><strong>de Estados</strong></td>
+<td>El<br>diagrama<br>generado por IA sí<br>refleja un ciclo de<br>vida razonable para<br>la entidad Consulta:<br>creación, recepción,<br>análisis, aclaración,<br>consulta a base de<br>conocimiento,<br>resolución,<br>escalamiento, error<br>NLP y cierre. Eso<br>encaja con la lógica<br>del caso de uso y<br>con<br>el<br>comportamiento<br>esperado<br>del<br>asistente.</td>
+<td>Hay<br>una<br>simplificación en los<br>nombres de estado y<br>en la notación: por<br>ejemplo,<br>EnConsultaBC<br>resulta<br>menos<br>legible<br>que<br>“ConsultandoBaseC<br>onocimiento”.<br>Además, el control<br>de<br>transiciones<br>podría<br>ser<br>más<br>explícito en las rutas<br>de<br>aclaración,<br>escalamiento<br>y<br>cierre.</td>
+<td>La<br>IA<br>buscó<br>reducir texto en<br>los estados para<br>hacer el diagrama<br>más<br>compacto.<br>Sin embargo, eso<br>afectó la claridad<br>semántica.</td>
+<td>Renombrar<br>estados<br>con<br>nombres<br>más<br>completos<br>y<br>consistentes,<br>agregar<br>guardias<br>claras<br>para<br>consulta ambigua,<br>fallo<br>NLP<br>y<br>respuesta humana,<br>e<br>incluir<br>una<br>transición<br>final<br>más natural desde<br>Resuelta<br>hacia<br>Cerrada.</td>
+</tr>
+<tr class="odd">
+<td><strong>Diagrama</strong><br><strong>de Clases</strong><br><strong>enriquecid</strong><br><strong>o</strong></td>
+<td>El modelo de IA<br>incorporó<br>correctamente<br>las<br>clases centrales del<br>dominio:<br>Ciudadano,<br>Consulta,<br>Trámite,<br>Requisito,<br>BaseDeConocimient<br>o,<br>Asistente,</td>
+<td>En comparación con<br>el modelo inicial, el<br>diagrama de IA no<br>conserva<br>algunos<br>detalles<br>más<br>específicos, como el<br>uso explícito de un<br>estado<br>enumerado<br>para la consulta, ni<br>algunas propiedades</td>
+<td>La IA tendió a<br>generalizar<br>el<br>modelo<br>y<br>a<br>enriquecerlo con<br>clases auxiliares,<br>pero<br>redujo<br>precisión<br>en<br>atributos<br>y<br>en<br>ciertas relaciones<br>del dominio.</td>
+<td>Ajustar<br>el<br>diagrama<br>para<br>recuperar<br>atributos<br>específicos<br>del<br>dominio,<br>definir<br>un<br>enum<br>de<br>estado, y reforzar<br>asociaciones entre<br>Consulta,</td>
+</tr>
+</tbody>
+</table>
+<!-- ===== PAGE 20 of 22 ===== -->
+</section>
+<section id="page-20" class="level2">
+<h2 class="anchored" data-anchor-id="page-20">Page 20</h2>
+<p>⚠ [[fig:p20:1]] — image(s) on this page without a caption; render page 20 to view.</p>
+<p><strong>FEIRNNR - Carrera de Computación</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>FuncionarioMunicip<br>al, además de clases<br>útiles<br>como<br>SesionConversacion<br>al,<br>Respuesta<br>y<br>Escalamiento.<br>En<br>ese<br>sentido,<br>sí<br>enriqueció<br>el<br>modelo<br>conceptual<br>inicial.</th>
+<th>y<br>relaciones<br>más<br>finas<br>del<br>modelo<br>conceptual<br>previo.<br>También<br>quedó<br>menos cercano al<br>estilo del diagrama<br>original,<br>que<br>mostraba<br>atributos<br>más<br>ligados<br>al<br>dominio.</th>
+<th></th>
+<th>Asistente,<br>BaseDeConocimie<br>nto<br>y<br>FuncionarioMunic<br>ipal sin perder el<br>enriquecimiento<br>logrado.</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Diagrama</strong><br><strong>de</strong><br><strong>Despliegue</strong></td>
+<td>La IA generó una<br>arquitectura<br>distribuida<br>coherente:<br>cliente<br>web,<br>servidor<br>de<br>aplicación, base de<br>datos, servidor de<br>administración<br>y<br>servicio de correo.<br>Esto coincide con la<br>idea de separación<br>modular, seguridad<br>y<br>disponibilidad<br>descrita<br>en<br>el<br>documento base.</td>
+<td>El nuevo diagrama<br>omitió<br>algunos<br>detalles técnicos que<br>estaban en la versión<br>original, como la<br>referencia explícita<br>al<br>stack<br>Python/FastAPI,<br>BERT/NLP,<br>HTML/CSS/JS y el<br>nodo separado para<br>el funcionario GAD.<br>También<br>quedó<br>menos explícita la<br>comunicación entre<br>nodos<br>mediante<br>HTTPS/TCP-IP<br>en<br>todos los enlaces.</td>
+<td>La IA priorizó<br>una<br>representación<br>limpia y general,<br>pero no conservó<br>todos los detalles<br>de<br>implementación<br>presentes en el<br>documento<br>original.</td>
+<td>Reincorporar<br>el<br>nodo<br>del<br>funcionario GAD,<br>especificar mejor<br>tecnologías<br>y<br>protocolos,<br>y<br>etiquetar<br>las<br>conexiones<br>principales<br>con<br>HTTPS y, cuando<br>corresponda,<br>TCP/IP para dejar<br>más<br>clara<br>la<br>infraestructura<br>real.</td>
+</tr>
+</tbody>
+</table>
+<p><em>Tabla 1. Comparativa y análisis de discrepancias</em></p>
+<section id="enlace-al-video-demostrativo-público-o-con-acceso-o-presentación-utilizada." class="level3">
+<h3 class="anchored" data-anchor-id="enlace-al-video-demostrativo-público-o-con-acceso-o-presentación-utilizada."><strong>5.5. Enlace al video demostrativo (público o con acceso) o presentación utilizada.</strong></h3>
+<p><strong>Declaración de uso de IA:</strong></p>
+<p>Para la elaboración de esta práctica se utilizaron herramientas de inteligencia artificial como ChatGPT, Claude y Gemini, como apoyo en la generación de ideas, organización de contenido y creación de diagramas. El uso de estas herramientas fue complementario, ya que el análisis, adaptación al contexto y validación de la información fueron realizados de manera responsable como autor.</p>
+<!-- ===== PAGE 21 of 22 ===== -->
+</section>
+</section>
+<section id="page-21" class="level2">
+<h2 class="anchored" data-anchor-id="page-21">Page 21</h2>
+<p>⚠ [[fig:p21:1]] — image(s) on this page without a caption; render page 21 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+</section>
+<section id="preguntas-de-control" class="level2">
+<h2 class="anchored" data-anchor-id="preguntas-de-control"><strong>6. Preguntas de Control</strong></h2>
+<p>Las siguientes preguntas permiten al estudiante verificar la comprensión del tema.</p>
+<section id="qué-ventajas-y-desventajas-observaste-al-utilizar-ia-para-generar-diagramas-uml" class="level4">
+<h4 class="anchored" data-anchor-id="qué-ventajas-y-desventajas-observaste-al-utilizar-ia-para-generar-diagramas-uml"><strong>¿Qué ventajas y desventajas observaste al utilizar IA para generar diagramas UML?</strong></h4>
+<p>La principal ventaja fue la rapidez, la IA permite obtener una base visual completa en poco tiempo y con una estructura razonable desde el primer intento también ayuda a organizar ideas y a pasar de requisitos textuales a modelos gráficos con menos esfuerzo. La desventaja más visible fue que la IA tiende a simplificar o generalizar algunos elementos del dominio, omitiendo detalles finos, relaciones específicas o reglas de negocio que sí están en los requisitos. En el caso del proyecto, la IA sí captó la arquitectura general, pero no siempre conservó toda la trazabilidad de los requisitos.</p>
+</section>
+<section id="los-diagramas-generados-por-ia-reflejaron-fielmente-los-requisitos-por-qué-sí-o-no" class="level4">
+<h4 class="anchored" data-anchor-id="los-diagramas-generados-por-ia-reflejaron-fielmente-los-requisitos-por-qué-sí-o-no"><strong>¿Los diagramas generados por IA reflejaron fielmente los requisitos? ¿Por qué sí o no?</strong></h4>
+<p>Los reflejaron parcialmente y con buena fidelidad en los casos principales, sobre todo en consulta de trámites, secuencia de atención y despliegue general pero, no fueron totalmente fieles porque varios requisitos quedaron implícitos o ausentes, como la sugerencia de trámites relacionados, la gestión del contexto conversacional y algunos detalles de la arquitectura y de la notificación humana por lo que, la IA captó la lógica central, pero no toda la precisión funcional y estructural del documento original.</p>
+</section>
+<section id="qué-tipo-de-errores-fueron-más-frecuentes-en-los-modelos-de-comportamiento-y-en-los-estructurales" class="level4">
+<h4 class="anchored" data-anchor-id="qué-tipo-de-errores-fueron-más-frecuentes-en-los-modelos-de-comportamiento-y-en-los-estructurales"><strong>¿Qué tipo de errores fueron más frecuentes en los modelos de comportamiento? ¿Y en los estructurales?</strong></h4>
+<p>En los modelos de comportamiento fueron más frecuentes las omisiones de condiciones, guardias y rutas alternativas completas, especialmente en la gestión del contexto, el escalamiento y la precisión de estados, en los modelos estructurales, los errores más comunes fueron la simplificación excesiva de atributos, la pérdida de algunos detalles del modelo conceptual y la omisión de nodos o protocolos específicos en el despliegue, la IA suele resolver bien el “qué pasa”, pero se vuelve menos precisa en el “cómo se estructura” y en el “qué detalle exacto debe conservarse”.</p>
+</section>
+</section>
+<section id="conclusiones" class="level2">
+<h2 class="anchored" data-anchor-id="conclusiones"><strong>7. Conclusiones</strong></h2>
+<ul>
+<li><p>La utilización de herramientas de inteligencia artificial permitió generar diagramas UML de manera rápida y estructurada, reduciendo significativamente el tiempo requerido para pasar de los requisitos textuales a representaciones visuales del sistema. Esto facilitó la construcción inicial de los modelos y permitió disponer de propuestas de diseño en etapas tempranas del proceso de desarrollo. Sin embargo, se evidenció que la rapidez obtenida debe complementarse con una revisión técnica para garantizar la calidad de los resultados.</p></li>
+<li><p>El análisis comparativo mostró que la IA logró identificar correctamente los actores principales, los procesos fundamentales y la arquitectura general del asistente virtual municipal. No obstante, algunos requisitos específicos, reglas de negocio y relaciones más detalladas del dominio no fueron representados completamente o aparecieron simplificados. Esto demuestra que la IA posee una buena capacidad para comprender el contexto general del sistema, pero aún presenta limitaciones para capturar todos los detalles requeridos en modelos de software especializados.</p></li>
+<li><p>Durante la práctica se observó que los diagramas obtenidos mejoraron considerablemente cuando los prompts incluyeron información detallada sobre el contexto, los requisitos, las restricciones y el formato esperado. Esto permitió generar modelos más completos y cercanos a las necesidades reales del proyecto. Por lo tanto, la formulación adecuada de prompts constituye un factor crítico para aprovechar eficazmente las capacidades de la inteligencia artificial en tareas de análisis y diseño de software.</p></li>
+<li><p>Los resultados obtenidos evidencian que las herramientas basadas en IA pueden convertirse en un apoyo importante durante las fases de análisis y diseño, especialmente en proyectos donde existe una gran cantidad de requisitos o donde se requiere generar múltiples diagramas en poco tiempo. Sin embargo, su utilización debe acompañarse de mecanismos de validación, trazabilidad y control de calidad que aseguren la consistencia de los modelos</p></li>
+</ul>
+<!-- ===== PAGE 22 of 22 ===== -->
+</section>
+<section id="page-22" class="level2">
+<h2 class="anchored" data-anchor-id="page-22">Page 22</h2>
+<p>⚠ [[fig:p22:1]] — image(s) on this page without a caption; render page 22 to view.</p>
+<!-- Start of picture text -->
+<p>FEIRNNR - Carrera de Computación<br><!-- End of picture text --></p>
+<p>generados. De esta forma, la IA puede contribuir a incrementar la productividad sin comprometer la calidad del proceso de ingeniería de software.</p>
+</section>
+<section id="recomendaciones" class="level2">
+<h2 class="anchored" data-anchor-id="recomendaciones"><strong>8. Recomendaciones</strong></h2>
+<ul>
+<li><p>Validar cada diagrama con los requisitos originales antes de considerarlo final, especialmente en casos de uso, secuencia y clases.</p></li>
+<li><p>Incluir en los prompts no solo el rol y la tarea, sino también las relaciones obligatorias, los estados y los escenarios alternativos para reducir omisiones.</p></li>
+<li><p>Corregir manualmente los diagramas generados por IA cuando falten atributos, relaciones o nodos de despliegue que sean importantes para el dominio.</p></li>
+<li><p>Mantener una tabla de discrepancias por diagrama, porque eso demuestra análisis crítico y cumple con lo que pide la guía de la práctica.</p></li>
+</ul>
+</section>
+<section id="bibliografía-referencias" class="level2">
+<h2 class="anchored" data-anchor-id="bibliografía-referencias"><strong>9. Bibliografía / Referencias</strong></h2>
+<p>[1] W. Chamba-Zaragocín, E. Guamán-Quinche, F. Alvarez-Pineda, J. Guamán-Quinche, G. Zaragocín-Arrobo, and G. Valarezo-Benítez, Análisis y diseño preliminar de software basado en el modelado de requisitos y casos de uso. Un enfoque teórico y práctico. Loja, Ecuador: Editorial Universitaria UNL, 2025, pp.&nbsp;25–47</p>
+<p>[2] J. Miles y D. Hamilton, Learning UML 2.0: A Pragmatic Introduction to UML, 2nd ed.&nbsp;O’Reilly Media, 2023.</p>
+<p>[3] IEEE Computer Society, Guide to the Software Engineering Body of Knowledge (SWEBOK), Version 4.0. Piscataway, NJ, USA: IEEE, 2025. [Acceder a recurso].</p>
+<p>[4] B. Meyer, “The AI revolution in software engineering,” IEEE Software, vol.&nbsp;41, no. 1, pp.&nbsp;10-15, 2024.</p>
+<p>[5] I. Sommerville, Software Engineering, 10th ed.&nbsp;Boston, MA, USA: Addison-Wesley, 2015, pp.&nbsp;45–78.</p>
+<p>[6] R. S. Pressman, Ingeniería del software: Un enfoque práctico, 7ma ed.&nbsp;México D.F., México: McGraw-Hill, 2010, pp.&nbsp;39–62.</p>
+<p>[7] Object Management Group (OMG), “Unified Modeling Language (UML) Specification,” 2025. [En línea]. Disponible en: https://www.omg.org/spec/UML/</p>
+<p>[8] PlantUML, “PlantUML Language Reference Guide,” 2025. [En línea]. Disponible en: <u>https://plantuml.com/es/guide</u></p>
+</section>
+<section id="anexos" class="level2">
+<h2 class="anchored" data-anchor-id="anexos"><strong>10.Anexos</strong></h2>
+<p><strong>Repositorio de Modelos:</strong> https://drive.google.com/drive/folders/1NNcEuz2sJQ13cCbFOAM_DHjdAtUA_a1?usp=sharing</p>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

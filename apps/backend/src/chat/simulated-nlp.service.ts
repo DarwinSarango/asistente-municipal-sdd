@@ -1,16 +1,17 @@
 import { Injectable } from '@nestjs/common';
 import { KnowledgeBaseRepository } from './knowledge-base.repository';
+import { INlpService } from './interfaces/nlp-service.interface';
 import { NlpResult } from './types';
 
 const MUNICIPAL_TERMS = ['tramite', 'trámite', 'municipal', 'municipio', 'gad', 'permiso', 'licencia', 'patente', 'predial', 'construccion', 'construcción', 'requisito', 'requisitos', 'costo', 'horario', 'tiempo', 'certificado', 'catastro', 'uso', 'suelo', 'funcionamiento', 'evento', 'publicidad', 'agua', 'alcantarillado', 'tasa', 'ordenanza'];
 const GENERIC_NAME_TOKENS = new Set(['de', 'del', 'la', 'el', 'para', 'municipal', 'municipales', 'solicitud', 'certificado', 'permiso']);
 const GREETINGS = ['hola', 'buenos dias', 'buen dia', 'buenas tardes', 'buenas noches', 'que tal', 'saludos'];
-const NON_MUNICIPAL_TERMS = ['cedula', 'cédula', 'pasaporte', 'matricula vehicular', 'matrícula vehicular', 'registro civil', 'licencia de conducir'];
+const NON_MUNICIPAL_TERMS = ['cedula', 'cédula', 'pasaporte', 'matricula vehicular', 'matrícula vehicular', 'registro civil', 'licencia de conducir', 'hackeo', 'hackear', 'fraude', 'estafa', 'denuncia', 'denunciar'];
 const MUNICIPAL_UNAVAILABLE_TERMS = ['alcabala', 'plusvalia', 'plusvalía', 'linea de fabrica', 'línea de fábrica', 'permiso sanitario municipal', 'cementerio municipal'];
 const GENERIC_AMBIGUOUS_QUERIES = ['certificado', 'permiso', 'pago', 'licencia'];
 
 @Injectable()
-export class SimulatedNlpService {
+export class SimulatedNlpService implements INlpService {
   constructor(private readonly repository: KnowledgeBaseRepository) {}
 
   async identify(message: string): Promise<NlpResult> {
@@ -50,6 +51,14 @@ export class SimulatedNlpService {
     } catch {
       return { status: 'error', matches: [], normalizedText: this.normalize(message) };
     }
+  }
+
+  async generateDefinition(_nombre: string, descripcion: string): Promise<string> {
+    return descripcion;
+  }
+
+  async generateMunicipalResponse(_tramite: import('./types').TramiteDto): Promise<string> {
+    return '';
   }
 
   normalize(value: string) {

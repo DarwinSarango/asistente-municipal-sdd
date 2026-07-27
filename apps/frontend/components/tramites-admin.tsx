@@ -76,7 +76,7 @@ export function TramitesAdmin() {
   return (
     <main className={styles.shell}>
       <section className={styles.header}>
-        <p>API administrativa simulada sin login para práctica local</p>
+        <p>Panel administrativo de trámites municipales</p>
         <h1>Administración de trámites municipales</h1>
       </section>
 

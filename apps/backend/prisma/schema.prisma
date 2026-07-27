@@ -7,8 +7,48 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
+/// Patrón Party (Fowler): supertipo común para personas/roles que actúan como parte interesada.
+/// Evita duplicar atributos de identidad y contacto entre Ciudadano, FuncionarioMunicipal y AdministradorGAD.
+model Party {
+  id        String               @id
+  nombre    String
+  correo    String?
+  telefono  String?
+  tipo      String               // "ciudadano" | "funcionario" | "administrador"
+  cargo     String?
+  activo    Boolean              @default(true)
+  createdAt DateTime             @default(now())
+  updatedAt DateTime             @updatedAt
+
+  accountabilitiesAsCommissioner Accountability[] @relation("Commissioner")
+  accountabilitiesAsResponsible  Accountability[] @relation("Responsible")
+}
+
+/// Patrón Accountability (Fowler): relaciona dos Party (commissioner y responsible)
+/// durante un periodo de tiempo. Generaliza Escalamiento y otras relaciones de responsabilidad.
+model Accountability {
+  id             String   @id
+  tipo           String   // "escalamiento" | "gestion_conocimiento" | "atencion"
+  commissionerId String
+  responsibleId  String
+  objetoId       String?  // ID del objeto sobre el que se responde (Consulta, BaseConocimiento, etc.)
+  objetoTipo     String?  // "consulta" | "base_conocimiento"
+  estado         String   @default("pendiente") // "pendiente" | "en_curso" | "resuelta" | "cerrada"
+  fechaInicio    DateTime @default(now())
+  fechaFin       DateTime?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  commissioner Party @relation("Commissioner", fields: [commissionerId], references: [id])
+  responsible  Party @relation("Responsible", fields: [responsibleId], references: [id])
+}
+
+/// --- Nivel Operacional (Knowledge Level - Fowler) ---
+/// Datos concretos del día a día: instancias reales de trámites, consultas, respuestas.
+
 model Tramite {
   id             String      @id
+  tipoTramiteId  String?
   nombre         String
   descripcion    String
   costo          String?
@@ -17,6 +57,8 @@ model Tramite {
   activo         Boolean     @default(true)
   requisitos     Requisito[]
   keywords       Keyword[]
+
+  tipoTramite TipoTramite? @relation(fields: [tipoTramiteId], references: [id])
 }
 
 model Requisito {
@@ -43,4 +85,31 @@ model ConversationSession {
   clarificationAttempts Int      @default(0)
   updatedAt             DateTime @updatedAt
   createdAt             DateTime @default(now())
+}
+
+/// --- Nivel de Conocimiento (Knowledge Level - Fowler) ---
+/// Tipos y reglas que rigen las instancias operacionales.
+
+model TipoTramite {
+  id          String   @id
+  nombre      String
+  descripcion String?
+  activo      Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  tramites    Tramite[]
+  reglas      ReglaNegocio[]
+}
+
+model ReglaNegocio {
+  id            String   @id
+  codigo        String   // RN01-RN07
+  descripcion   String
+  tipoTramiteId String?
+  activo        Boolean  @default(true)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  tipoTramite TipoTramite? @relation(fields: [tipoTramiteId], references: [id])
 }

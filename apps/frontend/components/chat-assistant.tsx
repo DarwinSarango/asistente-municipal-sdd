@@ -18,7 +18,7 @@ export function ChatAssistant() {
   return (
     <main className={styles.shell}>
       <section className={styles.hero}>
-        <p className={styles.kicker}>GAD Municipal | NLP simulado</p>
+        <p className={styles.kicker}>GAD Municipal</p>
         <h1>Asistente virtual de trámites municipales</h1>
         <p>Consulta requisitos, costos, horarios y tiempos estimados de los trámites disponibles.</p>
       </section>
@@ -28,11 +28,21 @@ export function ChatAssistant() {
           {messages.length === 0 ? <p className={styles.empty}>Ejemplo: ¿Qué necesito para sacar la patente municipal?</p> : null}
           {messages.map((item) => (
             <article key={item.id} className={item.role === 'citizen' ? styles.citizen : styles.assistant}>
-              <p>{item.text}</p>
-              {item.response ? <ResponseDetails response={item.response} /> : null}
+              {item.role === 'citizen' ? (
+                <p>{item.text}</p>
+              ) : item.response?.type === 'answer' ? (
+                <ResponseDetails response={item.response} />
+              ) : item.response?.type === 'definition' ? (
+                <p className={styles.definitionText}>{item.text}</p>
+              ) : (
+                <>
+                  <p>{item.text}</p>
+                  {item.response ? <ResponseDetails response={item.response} /> : null}
+                </>
+              )}
             </article>
           ))}
-          {loading ? <p className={styles.loading}>Consultando base municipal simulada...</p> : null}
+          {loading ? <p className={styles.loading}><span className={styles.spinner} /> Consultando información municipal...</p> : null}
           {error ? <p className={styles.error}>{error}</p> : null}
         </div>
 
@@ -50,8 +60,8 @@ function ResponseDetails({ response }: { response: ChatResponse }) {
     return (
       <div className={styles.card}>
         <h2>{response.tramite.nombre}</h2>
-        <p>{response.tramite.descripcion}</p>
         <dl>
+          <dt>Qué es</dt><dd>{response.tramite.descripcion}</dd>
           <dt>Costo</dt><dd>{response.tramite.costo ?? 'No disponible'}</dd>
           <dt>Horario</dt><dd>{response.tramite.horario ?? 'No disponible'}</dd>
           <dt>Tiempo estimado</dt><dd>{response.tramite.tiempoEstimado ?? 'No disponible'}</dd>

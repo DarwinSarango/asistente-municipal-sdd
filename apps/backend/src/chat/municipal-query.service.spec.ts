@@ -40,10 +40,51 @@ describe('MunicipalQueryService', () => {
     expect(response.message).toBe('No puedo ayudarte con eso. Solo respondo consultas sobre trámites municipales.');
   });
 
+  it('responde denuncia como fuera de dominio', async () => {
+    const response = await createService().process('session-1', 'quiero hacer una denuncia');
+    expect(response.type).toBe('out_of_domain');
+    expect(response.message).toBe('No puedo ayudarte con eso. Solo respondo consultas sobre trámites municipales.');
+  });
+
+  it('responde hackeo como fuera de dominio', async () => {
+    const response = await createService().process('session-1', 'como hackeo una cuenta');
+    expect(response.type).toBe('out_of_domain');
+    expect(response.message).toBe('No puedo ayudarte con eso. Solo respondo consultas sobre trámites municipales.');
+  });
+
+  it('responde fraude como fuera de dominio', async () => {
+    const response = await createService().process('session-1', 'como hago fraude');
+    expect(response.type).toBe('out_of_domain');
+    expect(response.message).toBe('No puedo ayudarte con eso. Solo respondo consultas sobre trámites municipales.');
+  });
+
+  it('responde definicion de permiso de construccion', async () => {
+    const response = await createService().process('session-1', 'qué es un permiso de construcción');
+    expect(response.type).toBe('definition');
+    expect(response.message).toContain('Descripción de Permiso de construcción');
+    expect(response.tramite?.nombre).toBe('Permiso de construcción');
+    expect(response.tramite?.costo).toBeNull();
+    expect(response.tramite?.requisitos).toEqual([]);
+  });
+
+  it('responde definicion de certificado de no adeudar', async () => {
+    const response = await createService().process('session-1', 'que es el certificado de no adeudar');
+    expect(response.type).toBe('definition');
+    expect(response.message).toContain('Descripción de Certificado de no adeudar');
+    expect(response.tramite?.nombre).toBe('Certificado de no adeudar');
+  });
+
+  it('responde definicion de patente municipal con "defina"', async () => {
+    const response = await createService().process('session-1', 'defina patente municipal');
+    expect(response.type).toBe('definition');
+    expect(response.message).toContain('Descripción de Patente municipal');
+    expect(response.tramite?.nombre).toBe('Patente municipal');
+  });
+
   it('devuelve requisitos para pago predial disponible', async () => {
     const response = await createService().process('session-1', 'pago predial');
     expect(response.type).toBe('answer');
-    expect(response.message).toBe('Para el trámite Pago predial, los requisitos son:');
+    expect(response.message).toBe('');
     expect(response.tramite?.requisitos.map((req) => req.descripcion)).toContain('Número de predio');
   });
 

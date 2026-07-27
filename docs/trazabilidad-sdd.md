@@ -1,5 +1,34 @@
 # Matriz de Trazabilidad SDD
 
+## Requisitos Funcionales
+
+| RF | Nombre | Endpoint / Servicio | Controlador | Caso de Uso | Estado |
+| --- | --- | --- | --- | --- | --- |
+| RF01 | Consulta de trámites municipales | `POST /chat/query` | `ChatController.query()` | CU-01 | Implementado |
+| RF02 | Visualización de requisitos oficiales | `MunicipalQueryService.process()` -> `MunicipalResponseFactory.answer()` | `ChatController.query()` | CU-01 | Implementado |
+| RF03 | Identificación automática del trámite | `SimulatedNlpService.identify()` | `ChatController.query()` | CU-01 | Implementado |
+| RF04 | Solicitud de aclaraciones | `ConversationSessionService.markAmbiguous()` + `MunicipalResponseFactory.clarification()` | `ChatController.query()` | CU-01 | Implementado |
+| RF05 | Escalamiento a atención humana | `MunicipalResponseFactory.escalation()` tras 3 intentos | `ChatController.query()` | CU-02 | Implementado |
+| RF06 | Consulta de costos y horarios | Seed Prisma (costo, horario, tiempoEstimado) + respuesta en `MunicipalResponseFactory.answer()` | `ChatController.query()` | CU-01 | Implementado |
+| RF07 | Gestión contextual de conversación | `ConversationSessionService` (sesión, candidatos, reintentos) | `ChatController.query()` | CU-01 | Implementado |
+| RF08 | Sugerencia de trámites relacionados | `MunicipalResponseFactory.clarification()` con opciones | `ChatController.query()` | CU-01 | Implementado |
+| RF09 | Restricción al dominio municipal | `SimulatedNlpService` (MUNICIPAL_TERMS, NON_MUNICIPAL_TERMS) | `ChatController.query()` | CU-01 | Implementado |
+| RF10 | Actualización de base de conocimiento | `GET /tramites`, `POST /tramites`, `PUT /tramites/:id`, `DELETE /tramites/:id` | `TramitesController` | — | Implementado (sin auth) |
+| RF11 | Manejo de fallos NLP | `SimulatedNlpService` try/catch + `MunicipalResponseFactory.fallback()` | `ChatController.query()` | CU-01 | Implementado |
+
+## Requisitos No Funcionales
+
+| RNF | Nombre | Implementación | Estado |
+| --- | --- | --- | --- |
+| RNF01 | Tiempo de respuesta | Respuesta < 3s (validado en e2e con mock) | Implementado |
+| RNF02 | Disponibilidad del sistema | Arquitectura Cliente/Servidor, sin SPOF crítico en MVP local | Implementado |
+| RNF03 | Seguridad de la información | sessionId técnico sin datos personales; no se solicita identidad | Implementado |
+| RNF04 | Usabilidad del sistema | UI responsive, chat con altura acotada, scroll, resize: none | Implementado |
+| RNF05 | Precisión de respuestas | Respuestas controladas desde base de conocimiento simulada | Implementado |
+| RNF06 | Mantenibilidad | Arquitectura modular (NestJS módulos, repositorios, inyección de dependencias) | Implementado |
+
+## Matriz de Trazabilidad SDD Original
+
 | RF/RNF | Escenario spec | Tareas | Código / pruebas |
 | --- | --- | --- | --- |
 | RF01, RF02 | Consulta válida de requisitos | 3.1, 3.13, 4.4, 5.8, 6.2 | `MunicipalQueryService`, `ChatAssistant` |
@@ -8,7 +37,8 @@
 | RF05 | Escalamiento tras 3 intentos | 3.10, 5.6, 6.5 | `MunicipalResponseFactory` |
 | RF08 | Consulta fuera de dominio | 3.6, 4.6, 5.3, 6.4 | `SimulatedNlpService` |
 | RF01, RF03, RF04, RF08, RF10 | Corrección de saludos, cédula fuera de dominio, ambigüedad genérica y trámite municipal no registrado | Mejora correctiva de chat | `SimulatedNlpService`, `MunicipalResponseFactory`, pruebas backend/frontend |
-| RF11 | Costos, horarios y tiempos | 2.4, 2.5, 3.13, 4.4 | Seed Prisma, UI de respuesta |
+| RF06 | Costos, horarios y tiempos | 2.4, 2.5, 3.13, 4.4 | Seed Prisma, UI de respuesta |
+| RF11 | Manejo de fallos NLP | 3.12, 3.15, 5.7 | `MunicipalResponseFactory.fallback()`, `SimulatedNlpService` catch |
 | RNF01 | Respuesta menor a 3 segundos | 5.10, 7.4 | Prueba e2e de rendimiento local |
 | RNF03 | Protección de datos personales | 3.14, 4.2 | `sessionId` técnico sin datos personales |
 | RNF04 | Usabilidad | 4.1, 4.8, 7.5 | UI responsive |

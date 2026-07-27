@@ -52,7 +52,7 @@ describe('ChatAssistant', () => {
   it('muestra tramite no disponible con lista de tramites', async () => {
     mockFetch({
       type: 'not_found',
-      message: 'El trámite municipal consultado no está disponible en la base de conocimiento simulada. Puedes consultar uno de los trámites disponibles o contactar atención municipal.',
+      message: 'El trámite municipal consultado no está disponible actualmente. Puedes consultar uno de los trámites disponibles o contactar atención municipal.',
       tramite: null,
       options: [
         { id: 'actualizacion-catastro', nombre: 'Actualización de catastro' },

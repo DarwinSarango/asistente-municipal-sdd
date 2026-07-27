@@ -1,0 +1,218 @@
+{
+  "source_pdf": "ES1_Darwin_Sarango.pdf",
+  "source_sha256": "4cd38e6986b6266d3e3a4618d61bf4720433f8d22de5b7578b0068bd42789fd2",
+  "source_bytes": 1002695,
+  "pages": 18,
+  "totals": {
+    "figures": 18,
+    "raster_images": 24,
+    "tables": 11,
+    "scanned_pages": 0
+  },
+  "generated_with": "pymupdf4llm 1.28.0",
+  "pymupdf_version": "1.28.0",
+  "default_render_dpi": 150,
+  "markdown_file": "ES1_Darwin_Sarango.md",
+  "pdf_file": "ES1_Darwin_Sarango.pdf",
+  "render_command_template": "python \"C:/Users/Usuario iTC/Desktop/asistente-municipal-sdd/.agents/skills/read-pdfs/scripts/render_page.py\" \"C:/Users/Usuario iTC/Desktop/asistente-municipal-sdd/docs/ES1_Darwin_Sarango\" <page>",
+  "visuals_index": [
+    {
+      "page": 1,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p1:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p2:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p3:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p4:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p5:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p6:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p7:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p8:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p9:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p10:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p11:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p12:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p13:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p14:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p15:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p16:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p17:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p18:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    }
+  ]
+}

@@ -48,10 +48,49 @@ Artefactos revisados:
 
 ## Evidencia de Validación Reciente
 
-- `npm run test:backend`: 5 suites, 30 pruebas aprobadas.
+- `npm run test:backend`: 7 suites, 37 pruebas aprobadas.
 - `npm run test:backend:e2e`: 2 suites, 10 pruebas aprobadas.
 - `npm run test:frontend`: 2 suites, 15 pruebas aprobadas.
 - `npm run build`: backend NestJS y frontend Next.js compilan correctamente.
+
+## Mejoras Aplicadas (Julio 2026)
+
+### 1. Corrección de trazabilidad RF06/RF11
+- **Antes**: `trazabilidad-sdd.md` línea 11 asignaba RF11 a "Costos, horarios y tiempos".
+- **Después**: RF06 correctamente mapeado a costos/horarios, RF11 a manejo de fallos NLP.
+- RF11 ahora documentado como `MunicipalResponseFactory.fallback()`.
+
+### 2. Patrón DIP (Dependency Inversion) para NLP
+- **Antes**: `MunicipalQueryService` dependía de la clase concreta `SimulatedNlpService`.
+- **Después**: Se creó `INlpService` interface con token `NLP_SERVICE`. `SimulatedNlpService` implementa `INlpService`. `MunicipalQueryService` usa `@Inject(NLP_SERVICE)`.
+- **Beneficio**: Se puede intercambiar la implementación NLP sin modificar la lógica de negocio (OpenAI API real, otro proveedor, mock testing).
+
+### 3. Patrón Strategy para procesamiento NLP
+- **Antes**: `SimulatedNlpService` no implementaba ninguna interfaz común.
+- **Después**: `SimulatedNlpService implements INlpService`. Cualquier nueva estrategia NLP (por ejemplo, `OpenAiNlpService` o `HuggingFaceNlpService`) solo necesita implementar la misma interface.
+
+### 4. Trazabilidad RF-CU en controladores
+- **Antes**: `ChatController` y `TramitesController` no tenían comentarios de trazabilidad.
+- **Después**: Cada método de controlador documenta los RF y CU que implementa.
+
+### 5. Pruebas de controladores
+- **Antes**: Faltaban `chat.controller.spec.ts` y `tramites.controller.spec.ts`.
+- **Después**: Se agregaron ambas suites. Total: 7 suites backend, 37 tests.
+
+### 6. Prueba específica RF06 (costos y horarios)
+- **Antes**: No existía prueba que verificara costo/horario/tiempoEstimado en la respuesta.
+- **Después**: `MunicipalResponseFactory` incluye test `incluye costo, horario y tiempo estimado en la respuesta de tipo answer`.
+
+### 7. Historias de usuario formales
+- **Antes**: No existían en formato "Como [actor], quiero [funcionalidad], para [beneficio]".
+- **Después**: Se creó `docs/historias-de-usuario.md` con 12 HU (10 ciudadano, 1 admin, 1 funcionario).
+
+### 8. Modelo de dominio con patrones Fowler
+- **Antes**: Prisma schema con solo 4 modelos operacionales.
+- **Después**: Se agregaron modelos `Party`, `Accountability`, `TipoTramite`, `ReglaNegocio` implementando los patrones del catálogo de Fowler.
+  - **Party**: Supertipo común para Ciudadano/FuncionarioMunicipal/AdministradorGAD.
+  - **Accountability**: Relaciones temporales de responsabilidad entre partes.
+  - **Knowledge Level**: Separación entre reglas de negocio (`TipoTramite`, `ReglaNegocio`) y datos operacionales (`Tramite`, `Consulta`).
 
 ## Coherencia Agregada Para RF09
 

@@ -1,4 +1,4 @@
-export type ResponseType = 'answer' | 'clarification' | 'out_of_domain' | 'not_found' | 'fallback' | 'escalation' | 'greeting';
+export type ResponseType = 'answer' | 'definition' | 'clarification' | 'out_of_domain' | 'not_found' | 'fallback' | 'escalation' | 'greeting';
 
 export interface RequisitoDto {
   descripcion: string;

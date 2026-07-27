@@ -11,10 +11,10 @@ async function bootstrap() {
 
   const swaggerConfig = new DocumentBuilder()
     .setTitle('Asistente Municipal API')
-    .setDescription('API REST para chat ciudadano y administración simulada de trámites municipales.')
-    .setVersion('1.0')
-    .addTag('chat', 'Consulta ciudadana mediante NLP simulado')
-    .addTag('tramites', 'Administración simulada de trámites municipales')
+    .setDescription('API REST para chat ciudadano y administración de trámites municipales.')
+    .setVersion('2.0')
+    .addTag('chat', 'Consulta ciudadana mediante asistente NLP')
+    .addTag('tramites', 'Administración de trámites municipales')
     .build();
   const document = SwaggerModule.createDocument(app, swaggerConfig);
   SwaggerModule.setup('docs', app, document);

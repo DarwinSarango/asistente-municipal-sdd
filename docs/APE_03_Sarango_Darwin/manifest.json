@@ -1,0 +1,163 @@
+{
+  "source_pdf": "APE_03_Sarango_Darwin.pdf",
+  "source_sha256": "0eae935822e3d606dbc7792e0831f73d69b6688209aa832661562fbf9aecf5ed",
+  "source_bytes": 799838,
+  "pages": 13,
+  "totals": {
+    "figures": 13,
+    "raster_images": 17,
+    "tables": 10,
+    "scanned_pages": 0
+  },
+  "generated_with": "pymupdf4llm 1.28.0",
+  "pymupdf_version": "1.28.0",
+  "default_render_dpi": 150,
+  "markdown_file": "APE_03_Sarango_Darwin.md",
+  "pdf_file": "APE_03_Sarango_Darwin.pdf",
+  "render_command_template": "python \"C:/Users/Usuario iTC/Desktop/asistente-municipal-sdd/.agents/skills/read-pdfs/scripts/render_page.py\" \"C:/Users/Usuario iTC/Desktop/asistente-municipal-sdd/docs/APE_03_Sarango_Darwin\" <page>",
+  "visuals_index": [
+    {
+      "page": 1,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p1:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p2:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p3:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p4:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p5:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p6:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p7:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p8:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p9:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p10:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p11:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p12:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "scanned": false,
+      "placeholders": [
+        {
+          "token": "[[fig:p13:1]]",
+          "kind": "image",
+          "caption": null
+        }
+      ]
+    }
+  ]
+}
